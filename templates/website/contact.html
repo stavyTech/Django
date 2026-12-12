@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Contact — Orji Patience.W | Hire a Frontend Developer</title>
+  <meta name="description" content="Get in touch with Orji Patience.W to discuss your project. Available for remote frontend development, UI/UX design, landing pages, and business websites worldwide."/>
+  <meta name="keywords" content="hire frontend developer, contact web designer, remote developer for hire, React developer contact, web design inquiry"/>
+  <meta name="author" content="Orji Patience.W"/>
+  <meta property="og:title" content="Contact Orji Patience.W — Hire a Frontend Developer"/>
+  <meta property="og:description" content="Available for remote frontend development and UI/UX design projects worldwide. Let's build something great together."/>
+  <meta property="og:type" content="website"/>
+  <link rel="canonical" href="https://orjipatience.com/contact.html"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" media="all"/>
+
+  <!-- <link rel="stylesheet" href="main.css"> -->
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "vgZYuF3Jig065QDAq",
+      });
+   })();
+</script>
+  <style>
+    :root{--bg:#07080f;
+      --bg2:#0d0f1c;
+      --bg3:#12152a;
+      --surface:rgba(18,21,42,0.7);
+      --surface2:rgba(255,255,255,0.04);
+      --border:rgba(255,255,255,0.08);
+      --border2:rgba(255,255,255,0.14);
+      --text:#e8eaf0;
+      --text2:#9095b0;
+      --text3:#5a5f7a;
+      --accent:#7c6af7;
+      --accent2:#5eaeff;
+      --accent3:#b06af7;
+      --glow:rgba(124,106,247,0.35);
+      --font-head:'Sora','Segoe UI',system-ui,sans-serif;
+      --font-body:'DM Sans','Segoe UI',system-ui,sans-serif;
+      --font-mono:'DM Mono','Courier New',monospace;
+      --r:16px;
+      --r2:24px;
+    }
+    [data-theme="light"]
+    {--bg:#f4f5fc;
+      --bg2:#ffffff;
+      --bg3:#eceef8;
+      --surface:rgba(255,255,255,0.85);
+      --surface2:rgba(0,0,0,0.03);
+      --border:rgba(0,0,0,0.08);
+      --border2:rgba(0,0,0,0.14);
+      --text:#0e1020;
+      --text2:#555975;
+      --text3:#9095b0;
+      --glow:rgba(124,106,247,0.18);
+    }
+    *,*::before,
+    *::after{
+      box-sizing:border-box;
+      margin:0;
+      padding:0;
+    }
+    
+    html{
+      scroll-behavior:smooth;
+    }
+    body{font-family:var(--font-body);
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.65;
+      overflow-x:hidden;
+      transition:background .4s,color .4s;
+    }
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
+    ul{
+      list-style:none;
+    }
+    button{
+      cursor:pointer;
+      border:none;
+      background:none;
+      font-family:inherit;
+    }
+    ::-webkit-scrollbar{
+      width:5px;
+    }
+    ::-webkit-scrollbar-track{
+      background:var(--bg);
+    }::-webkit-scrollbar-thumb{
+      background:var(--accent);
+      border-radius:99px;
+    }
+    #loader{
+      position:fixed;
+      inset:0;
+      z-index:9999;
+      background:var(--bg);
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      gap:20px;
+      transition:opacity .6s,visibility .6s;animation:lG 0s 3s forwards;
+    }
+    @keyframes lG{to{opacity:0;visibility:hidden;pointer-events:none;}}#loader.hide{opacity:0;visibility:hidden;pointer-events:none;}
+    .ll{font-family:var(--font-head);font-size:2rem;font-weight:800;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+    .lb{width:180px;height:2px;background:var(--border);border-radius:99px;overflow:hidden;}.lf{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));animation:lF 2s ease-out forwards;}@keyframes lF{from{width:0}to{width:100%}}
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:0 5vw;height:68px;display:flex;align-items:center;justify-content:space-between;transition:all .4s;}
+    nav.scrolled{background:rgba(7,8,15,.88);backdrop-filter:blur(22px);border-bottom:1px solid var(--border);}[data-theme="light"] nav.scrolled{background:rgba(244,245,252,.88);}
+    .nav-logo{font-family:var(--font-head);font-size:1.25rem;font-weight:800;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+    .nav-links{display:flex;gap:2rem;align-items:center;}.nav-links a{font-size:.875rem;font-weight:500;color:var(--text2);transition:color .2s;position:relative;}
+    .nav-links a::after{content:'';position:absolute;left:0;bottom:-4px;width:0;height:1.5px;background:var(--accent);transition:width .3s;}
+    .nav-links a:hover,.nav-links a.active{color:var(--text);}.nav-links a:hover::after,.nav-links a.active::after{width:100%;}
+    .nav-right{display:flex;gap:12px;align-items:center;}
+    .theme-btn{width:38px;height:38px;border-radius:50%;background:var(--surface2);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:1rem;transition:all .2s;}.theme-btn:hover{border-color:var(--accent);}
+    .nav-cta{padding:8px 20px;border-radius:99px;background:linear-gradient(135deg,var(--accent),var(--accent3));color:#fff !important;font-size:.875rem;font-weight:600;transition:all .25s;box-shadow:0 0 20px var(--glow);}.nav-cta:hover{transform:translateY(-1px);}
+    .hamburger{display:none;flex-direction:column;gap:5px;width:28px;padding:4px;}.hamburger span{display:block;height:2px;width:100%;background:var(--text);border-radius:2px;}
+    .mobile-menu{display:none;position:fixed;inset:0;z-index:99;background:rgba(7,8,15,.97);backdrop-filter:blur(20px);flex-direction:column;align-items:center;justify-content:center;gap:2rem;}
+    .mobile-menu.open{display:flex;}.mobile-menu a{font-family:var(--font-head);font-size:1.75rem;font-weight:700;color:var(--text2);transition:color .2s;}.mobile-menu a:hover{color:var(--text);}
+    .mob-close{position:absolute;top:24px;right:5vw;font-size:1.5rem;color:var(--text2);}
+    .avail-bar{background:linear-gradient(90deg,rgba(74,222,128,.06),rgba(124,106,247,.06));border-bottom:1px solid rgba(74,222,128,.15);padding:9px 5vw;text-align:center;font-size:.82rem;color:var(--text2);display:flex;align-items:center;justify-content:center;gap:8px;margin-top:68px;}
+    .avail-dot{width:7px;height:7px;border-radius:50%;background:#4ade80;animation:pulse 2s infinite;flex-shrink:0;}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+    .page-hero{padding:80px 5vw 70px;position:relative;overflow:hidden;background:var(--bg);}
+    .hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 20% 50%,rgba(124,106,247,.1) 0%,transparent 70%),radial-gradient(ellipse 50% 40% at 85% 20%,rgba(94,174,255,.07) 0%,transparent 65%);}
+    .hero-grid{position:absolute;inset:0;background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse 80% 80% at center,black 30%,transparent 100%);opacity:.3;}
+    .container{max-width:1200px;margin:0 auto;position:relative;}
+    .breadcrumb{display:flex;align-items:center;gap:8px;font-size:.78rem;color:var(--text3);margin-bottom:1.5rem;font-family:var(--font-mono);}.breadcrumb a{color:var(--accent);}
+    .page-title{font-family:var(--font-head);font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;letter-spacing:-1.5px;line-height:1.1;margin-bottom:1.2rem;}
+    .grad{background:linear-gradient(135deg,var(--accent) 20%,var(--accent2) 60%,var(--accent3) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+    .page-sub{font-size:1.05rem;color:var(--text2);max-width:580px;line-height:1.75;}
+    .sec{padding:80px 5vw;}.sec-alt{background:var(--bg2);}
+    /* CONTACT GRID */
+    .contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:4rem;align-items:start;}
+    /* INFO SIDE */
+    .info-heading{font-family:var(--font-head);font-size:1.6rem;font-weight:800;letter-spacing:-.5px;margin-bottom:1rem;line-height:1.2;}
+    .info-text{font-size:.95rem;color:var(--text2);line-height:1.8;margin-bottom:2rem;}
+    .contact-cards{display:flex;flex-direction:column;gap:12px;margin-bottom:2.5rem;}
+    .cc{display:flex;align-items:center;gap:16px;padding:18px 20px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);transition:all .25s;}
+    .cc:hover{border-color:var(--accent);transform:translateX(4px);}
+    .cc-icon{width:44px;height:44px;border-radius:50%;background:var(--glow);border:1px solid var(--border2);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;}
+    .cc-label{font-size:.72rem;color:var(--text3);font-family:var(--font-mono);margin-bottom:2px;text-transform:uppercase;letter-spacing:1px;}
+    .cc-value{font-size:.9rem;font-weight:500;color:var(--text);}
+    .availability-card{background:var(--surface);border:1px solid var(--border2);border-radius:var(--r2);padding:24px;background-image:radial-gradient(ellipse 80% 70% at 50% 50%,rgba(74,222,128,.06) 0%,transparent 70%);}
+    .avail-title{font-family:var(--font-head);font-size:1rem;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+    .avail-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+    .avail-item{padding:12px;background:var(--surface2);border:1px solid var(--border);border-radius:var(--r);font-size:.82rem;}
+    .avail-item .day{font-weight:600;margin-bottom:3px;}
+    .avail-item .time{color:var(--text2);font-family:var(--font-mono);font-size:.75rem;}
+    .avail-item.off .day{color:var(--text3);}.avail-item.off .time{color:var(--text3);}
+    .response-promise{display:flex;align-items:center;gap:10px;margin-top:16px;padding:12px 16px;background:rgba(74,222,128,.07);border:1px solid rgba(74,222,128,.2);border-radius:var(--r);font-size:.85rem;color:var(--text2);}
+    .response-promise span{color:#4ade80;font-weight:600;}
+    /* FORM */
+    .form-wrap{background:var(--surface);border:1px solid var(--border);border-radius:var(--r2);padding:40px;backdrop-filter:blur(16px);}
+    .form-title{font-family:var(--font-head);font-size:1.4rem;font-weight:800;margin-bottom:6px;}
+    .form-subtitle{font-size:.875rem;color:var(--text2);margin-bottom:28px;}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+    .form-group{display:flex;flex-direction:column;gap:7px;margin-bottom:16px;}
+    .form-label{font-size:.8rem;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:.5px;}
+    .form-input,.form-textarea,.form-select{padding:13px 16px;background:var(--bg);border:1.5px solid var(--border);border-radius:var(--r);color:var(--text);font-family:var(--font-body);font-size:.9rem;outline:none;transition:border-color .2s,box-shadow .2s;width:100%;}
+    .form-input:focus,.form-textarea:focus,.form-select:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--glow);}
+    .form-input::placeholder,.form-textarea::placeholder{color:var(--text3);}
+    .form-textarea{resize:vertical;min-height:130px;}
+    .form-select option{background:var(--bg2);color:var(--text);}
+    .char-count{font-size:.72rem;color:var(--text3);text-align:right;font-family:var(--font-mono);}
+    .form-submit{width:100%;padding:15px;border-radius:99px;background:linear-gradient(135deg,var(--accent),var(--accent3));color:#fff;font-size:1rem;font-weight:700;box-shadow:0 0 30px var(--glow);transition:all .3s;display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px;}
+    .form-submit:hover{transform:translateY(-2px);box-shadow:0 0 50px var(--glow);}
+    .form-submit:disabled{opacity:.7;transform:none;}
+    .form-disclaimer{font-size:.75rem;color:var(--text3);text-align:center;margin-top:14px;line-height:1.6;}
+    /* SUCCESS STATE */
+    .success-state{display:none;text-align:center;padding:40px 20px;}
+    .success-state.show{display:block;}
+    .success-icon{font-size:4rem;margin-bottom:16px;}
+    .success-title{font-family:var(--font-head);font-size:1.5rem;font-weight:800;margin-bottom:10px;}
+    .success-text{color:var(--text2);line-height:1.7;margin-bottom:24px;}
+    /* TRUST SIGNALS */
+    .trust-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:5rem;}
+    .trust-card{padding:24px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r2);text-align:center;transition:all .3s;}
+    .trust-card:hover{border-color:var(--accent);transform:translateY(-3px);}
+    .trust-icon{font-size:1.8rem;margin-bottom:10px;}
+    .trust-title{font-family:var(--font-head);font-size:.9rem;font-weight:700;margin-bottom:6px;}
+    .trust-desc{font-size:.82rem;color:var(--text2);line-height:1.6;}
+    /* SOCIALS */
+    .social-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:2.5rem;}
+    .soc-card{display:flex;align-items:center;gap:12px;padding:14px 20px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);transition:all .25s;flex:1;min-width:180px;}
+    .soc-card:hover{border-color:var(--accent);transform:translateY(-2px);}
+    .soc-card-icon{width:38px;height:38px;border-radius:50%;background:var(--glow);border:1px solid var(--border2);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+    .soc-card-label{font-size:.72rem;color:var(--text3);font-family:var(--font-mono);margin-bottom:2px;}
+    .soc-card-name{font-size:.875rem;font-weight:600;}
+    footer{background:var(--bg2);border-top:1px solid var(--border);padding:60px 5vw 36px;}
+    .foot-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem;}
+    .foot-brand-p{font-size:.875rem;color:var(--text2);line-height:1.7;max-width:260px;margin-top:12px;}
+    .foot-socials{display:flex;gap:10px;margin-top:18px;}
+    .soc-link{width:36px;height:36px;border-radius:50%;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--text2);background:var(--surface2);transition:all .25s;}.soc-link:hover{border-color:var(--accent);color:var(--accent);}
+    .foot-col h4{font-size:.875rem;font-weight:700;margin-bottom:14px;}
+    .foot-col ul{display:flex;flex-direction:column;gap:9px;}.foot-col ul li a{font-size:.85rem;color:var(--text2);transition:color .2s;}.foot-col ul li a:hover{color:var(--accent);}
+    .foot-bottom{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding-top:1.5rem;border-top:1px solid var(--border);font-size:.8rem;color:var(--text3);}
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s;}.reveal.visible{opacity:1;transform:translateY(0);}
+    .reveal-left{opacity:0;transform:translateX(-28px);transition:opacity .7s,transform .7s;}.reveal-left.visible{opacity:1;transform:translateX(0);}
+    .reveal-right{opacity:0;transform:translateX(28px);transition:opacity .7s,transform .7s;}.reveal-right.visible{opacity:1;transform:translateX(0);}
+    @media(max-width:1024px){.contact-grid{grid-template-columns:1fr;}.foot-grid{grid-template-columns:1fr 1fr;}}
+    @media(max-width:768px){.sec{padding:60px 5vw;}.nav-links{display:none;}.hamburger{display:flex;}.form-row{grid-template-columns:1fr;}.form-wrap{padding:28px 20px;}.avail-grid{grid-template-columns:1fr 1fr;}.social-row{flex-direction:column;}.foot-grid{grid-template-columns:1fr;gap:2rem;}.foot-bottom{flex-direction:column;gap:8px;text-align:center;}}
+    @media(max-width:480px){.page-title{font-size:2rem;}.trust-grid{grid-template-columns:1fr 1fr;}}
+  </style>
+</head>
+<body>
+<div id="loader"><div class="ll">ORJI PATIENCE WILLIAMS/</div><div class="lb"><div class="lf">
+
+</div>
+</div>
+</div>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mob-close" id="mobClose">✕</button>
+  <a href="{% url 'home' %}" onclick="closeMob()">Home</a>
+  <a href="{% url 'about' %}" onclick="closeMob()">About</a>
+  <a href="{% url 'service' %}" onclick="closeMob()">Services</a>
+  <a href="{% url 'experience' %}" onclick="closeMob()">Experience</a>
+  <a href="{% url 'mywork' %}" onclick="closeMob()">My Work</a>
+  <a href="{% url 'blog' %}" onclick="closeMob()">Blog</a>
+  <a href="{% url 'contact' %}" onclick="closeMob()">Contact</a>
+</div>
+nav id="navbar">
+  <a class="nav-logo" href="{% url 'home' %}">Orji<span style="color:var(--accent2)">.</span>Patience</a>
+  <div class="nav-links">
+  <a href="{% url 'home' %}">Home</a>
+  <a href="{% url 'about' %}">About</a>
+  <a href="{% url 'service' %}">Services</a>
+  <a href="{% url 'experience' %}">Experience</a>
+  <a href="{% url 'mywork' %}">My Work</a>
+  <a href="{% url 'blog' %}">Blog</a>
+  <a href="{% url 'contact' %}" class="active">Contact</a></div>
+  <div class="nav-right">
+    <button class="theme-btn" id="themeToggle">🌙</button>
+  <a href="{% url 'contact' %}" class="nav-cta">Hire Me</a>
+  <button class="hamburger" id="hamburger"><span></span>
+    <span></span><span>
+
+    </span>
+  </button>
+</div>
+</nav>
+<div class="avail-bar"><span class="avail-dot"></span><strong style="color:var(--text)">Currently available</strong> — Responding to all inquiries within 24 hours</div>
+
+<div class="page-hero">
+  <div class="hero-bg">
+
+  </div>
+  <div class="hero-grid"></div>
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="{% url 'home' %}">Home</a>
+      <span>/</span><span>Contact</span>
+    </div>
+      <h1 class="page-title">Let's Build Something<br><span class="grad">Extraordinary</span></h1>
+      <p class="page-sub">Have a project in mind? Tell me about it. I respond to every inquiry personally and promptly — no auto-replies, no delays.</p>
+    </div>
+  </div>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="reveal-left  cont">
+        <div class="section-label">Contact</div>
+        <h2 class="section-title">Let's Build<br>
+          <span style="background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">Together</span></h2>
+        <p style="color:var(--text2);line-height:1.8;margin-bottom:2rem;">Have a project in mind? I'd love to hear about it. Send me a message and let's create something remarkable.</p>
+        <div class="contact-links">
+          <a href="mailto:hello@ariasoleil.dev" class="contact-link-item">
+            <div class="cli-icon">✉️</div>
+            <div>
+              <div class="cli-label">Email</div>
+              <div class="cli-value">stavytech@gmail.com</div>
+            </div>
+          </a>
+          <a href="https://wa.me/2348147599784" class="contact-link-item">
+            <div class="cli-icon">💬</div>
+            <div>
+              <div class="cli-label">WhatsApp</div>
+              <div class="cli-value">+234 814 759 784</div>
+            </div>
+          </a>
+          <a href="#" class="contact-link-item">
+            <div class="cli-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.86-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46C23.2 24 24 23.23 24 22.28V1.72C24 .77 23.2 0 22.23 0z"/></svg>
+            </div>
+            <div>
+              <div class="cli-label">LinkedIn</div>
+              <div class="cli-value">https://www.linkedin.com/in/orji-patience-williams-1a086728a/</div>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/orji-patience-williams-1a086728a/" class="contact-link-item">
+            <div class="cli-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.4.6.1.82-.26.82-.58v-2.02c-3.34.72-4.04-1.61-4.04-1.61-.54-1.38-1.32-1.75-1.32-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.48 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.05.14 3 .4 2.28-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </div>
+            <div>
+              <div class="cli-label">GitHub</div>
+              <div class="cli-value">https://github.com/stavyTech</div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="  cont">
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--r2);backdrop-filter:blur(12px);">
+          <h3 style="font-family:var(--font-head);font-size:1.3rem;font-weight:700;margin-bottom:8px;">Send a Message</h3>
+          <p style="font-size:0.85rem;color:var(--text2);margin-bottom:28px;">I'll respond within 24 hours. Promise. ✨</p>
+
+       <form class="contact-form" id="contactForm">
+  <div class="form-row">
+    <div class="form-group">
+      <label class="form-label">Your Name *</label>
+      <input type="text" class="form-input" placeholder="Jane Doe" required name="name"/>
+    </div>
+    <div class="form-group">
+      <label class="form-label">Email Address *</label>
+      <input type="email" class="form-input" placeholder="jane@company.com" required name="email"/>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label class="form-label">Service Needed</label>
+    <select class="form-select" name="projectType">
+      <option value="">Select Optional...</option>
+      <option>Website Development</option>
+      <option>Landing Page</option>
+      <option>Business Website</option>
+      <option>E-commerce</option>
+      <option>Dashboard / Web App</option>
+      <option>Website Redesign</option>
+      <option>UI/UX Design</option>
+      <option value="">Select Business Registration type...</option>
+      <option>Business Registration</option>
+      <option>Company Registration</option>
+      <option>NGO Registration</option>
+      <option>Annual Returns</option>
+      <option>Change of Business / Company Name or Ownership</option>
+      <option>NIN Processing</option>
+      <option>International passport processing</option>
+      <option>Other</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label class="form-label">Project Budget for website development</label>
+    <select class="form-select" name="projectBudget">
+      <option value="">Select Optional...</option>
+      <option>$500 – $1,000</option>
+      <option>$1,000 – $3,000</option>
+      <option>$3,000 – $5,000</option>
+      <option>$5,000 – $10,000</option>
+      <option>$10,000+</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label class="form-label">Reason for Contacting *</label>
+    <textarea class="form-textarea" placeholder="Describe your project, goals, timeline, and any specific requirements..." required name="projectDetails"></textarea>
+  </div>
+
+  <button type="submit" class="form-submit">
+    <span id="submitText">Send Message 🚀</span>
+  </button>
+</form>
+
+           
+            <p class="form-note">🔒 Your information is safe. No spam, ever.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+
+document.getElementById('contactForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  
+  const submitText = document.getElementById('submitText');
+  submitText.textContent = 'Sending...';
+
+  // Replace 'YOUR_PUBLIC_KEY' with your actual EmailJS public key string
+  emailjs.sendForm('service_2uvk2xl', 'template_2060kkp', '#contactForm')
+    .then((response) => {
+      console.log('SUCCESS!', response.status, response.text);
+      window.alert('Message sent successfully! I will get back to you within 24 hours. Thank you for reaching out!');
+      
+      // Reset the form and the button text
+      document.getElementById('contactForm').reset();
+      submitText.textContent = 'Send Message 🚀';
+    }, (error) => {
+      console.log('FAILED...', error);
+      window.alert('Oops! Something went wrong while sending your message. Please try again later or contact me directly at hello@ariasoleil.dev. Thank you for your understanding!');
+      
+      // Reset button text so they can try again
+      submitText.textContent = 'Send Message 🚀';
+    });
+});
+
+
+ </script>
+
+    <!-- TRUST SIGNALS -->
+    <div class="trust-grid">
+      <div class="trust-card reveal"><div class="trust-icon">⚡</div><h3 class="trust-title">Fast Response</h3><p class="trust-desc">I respond to every message personally within 2 hours on weekdays. No auto-replies, no delays.</p></div>
+      <div class="trust-card reveal"><div class="trust-icon">🤝</div><h3 class="trust-title">No Commitment Required</h3><p class="trust-desc">Send me your project details for free. No obligation to hire — just an honest conversation about your goals.</p></div>
+      <div class="trust-card reveal"><div class="trust-icon">📋</div><h3 class="trust-title">Detailed Proposal</h3><p class="trust-desc">I'll send a clear project proposal with timeline, deliverables, and transparent pricing — no hidden costs.</p></div>
+      <div class="trust-card reveal"><div class="trust-icon">🌍</div><h3 class="trust-title">Work With Anyone</h3><p class="trust-desc">I've worked with clients in 12+ countries. Timezone differences are never a barrier to great collaboration.</p></div>
+    </div>
+
+    <!-- SOCIAL PROFILES -->
+    <div style="margin-top:4rem;">
+      <div style="font-family:var(--font-head);font-size:1.1rem;font-weight:700;margin-bottom:1rem;text-align:center;" class="reveal">Or Connect On</div>
+      <div class="social-row reveal">
+        <a href="#" class="soc-card" target="_blank"><div class="soc-card-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.86-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45z"/></svg></div><div><div class="soc-card-label">Professional Network</div><div class="soc-card-name">LinkedIn</div></div></a>
+        <a href="#" class="soc-card" target="_blank"><div class="soc-card-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.4.6.1.82-.26.82-.58v-2.02c-3.34.72-4.04-1.61-4.04-1.61-.54-1.38-1.32-1.75-1.32-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.48 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.05.14 3 .4 2.28-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></div><div><div class="soc-card-label">Open Source Projects</div><div class="soc-card-name">GitHub</div></div></a>
+        <a href="#" class="soc-card" target="_blank">
+          <div class="soc-card-icon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </div><div><div class="soc-card-label">Dev Thoughts &amp; Updates</div><div class="soc-card-name">Twitter / X</div></div></a>
+
+        <a href="#" class="soc-card" target="_blank">
+          <div class="soc-card-icon">   <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.7V4.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.4V11H8v3h2.6v8h2.9z"/>
+</svg></div><div><div class="soc-card-label">Social media Platform</div><div class="soc-card-name">facebook</div></div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="nav-logo">ORJI<span style="color:var(--accent2)">.</span>PATIENCE</span>
+      <p>Building modern digital experiences for brands, startups, and businesses worldwide. Available for remote opportunities globally.</p>
+      <div class="footer-socials">
+       <a href="https://github.com/stavyTech"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="social-link"
+   title="GitHub">
+
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="pointer-events:none;">
+        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.4.6.1.82-.26.82-.58v-2.02c-3.34.72-4.04-1.61-4.04-1.61-.54-1.38-1.32-1.75-1.32-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.48 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.05.14 3 .4 2.28-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
+    </svg>
+
+</a>
+        <a href="https://www.linkedin.com/in/orji-patience-williams-1a086728a/" class="social-link" title="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.86-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46C23.2 24 24 23.23 24 22.28V1.72C24 .77 23.2 0 22.23 0z"/></svg>
+        </a>
+
+         <a href="https://wa.me/2348147599784" class="social-link" title="Whatsapp">
+         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .13 5.36.13 11.93c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.93 11.93 0 0 0 5.77 1.47h.01c6.57 0 11.93-5.36 11.93-11.93 0-3.19-1.24-6.19-3.48-8.41zM12.07 21.8a9.88 9.88 0 0 1-5.03-1.37l-.36-.21-3.73.98.99-3.64-.23-.37a9.86 9.86 0 1 1 8.36 4.61zm5.42-7.39c-.3-.15-1.77-.87-2.05-.97-.27-.1-.47-.15-.67.15s-.77.97-.94 1.17c-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.08 4.48.71.31 1.27.49 1.71.63.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.69.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+</svg>
+        </a>
+        <!-- <a href="mailto:hello@ariasoleil.dev" class="social-link" title="Email">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a> -->
+
+         <a href="#" class="social-link" title="Twitter / X">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/willi_fav/" class="social-link" title="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M7.75 2C4.57 2 2 4.57 2 7.75v8.5C2 19.43 4.57 22 7.75 22h8.5C19.43 22 22 19.43 22 16.25v-8.5C22 4.57 19.43 2 16.25 2h-8.5zm0 2h8.5A3.75 3.75 0 0 1 20 7.75v8.5A3.75 3.75 0 0 1 16.25 20h-8.5A3.75 3.75 0 0 1 4 16.25v-8.5A3.75 3.75 0 0 1 7.75 4zM17 5.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/>
+    </svg>
+        </a>
+
+           <a href="https://web.facebook.com/patience.williams.562329" class="social-link" title="facebook / F">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.7V4.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.4V11H8v3h2.6v8h2.9z"/>
+</svg>
+        </a>
+
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Frontend Development</a></li>
+        <li><a href="#services">Bussiness / Company Registeration</a></li>
+        <li><a href="#services">Landing Pages</a></li>
+        <li><a href="#services">Business Websites</a></li>
+        <li><a href="#services">E-commerce</a></li>
+        <li><a href="#services">Website Redesign</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="stavytech@gmail.com">stavytech@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/orji-patience-williams-1a086728a/" target="_blank" >LinkedIn Profile</a></li>
+        <li><a href="https://github.com/stavyTech" target="_blank">GitHub</a></li>
+        <li><a href="https://twitter.com/stavytech/" target="_blank">Twitter / X</a></li>
+        <li><a href="https://www.upwork.com/freelancers/orjipatiencewilliams" target="_blank">Upwork Profile</a></li>
+        <li><a href="img/ORJI PATIENCE WILLIAMS customer support .pdf" target="_blank" download>Download CV</a></li>
+          
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom" style="max-width:1200px;margin:0 auto">
+    <span>© 2026 <span>Orji Patience.W</span>. All rights reserved.</span>
+    <span>Crafted with <span>♥</span> and strong coffee ☕</span>
+  </div>
+</footer>
+
+
+
+<script>
+  function hideL(){var l=document.getElementById('loader');if(l)l.classList.add('hide');}
+  document.addEventListener('DOMContentLoaded',function(){setTimeout(hideL,1600);});setTimeout(hideL,2500);
+  var nav=document.getElementById('navbar');
+  window.addEventListener('scroll',function(){if(nav)nav.classList.toggle('scrolled',window.scrollY>20);});
+  document.getElementById('hamburger').addEventListener('click',function(){document.getElementById('mobileMenu').classList.add('open');});
+  document.getElementById('mobClose').addEventListener('click',function(){document.getElementById('mobileMenu').classList.remove('open');});
+  function closeMob(){document.getElementById('mobileMenu').classList.remove('open');}
+  var tb=document.getElementById('themeToggle');var th='dark';
+  tb.addEventListener('click',function(){th=th==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',th);tb.textContent=th==='dark'?'🌙':'☀️';});
+  var els=document.querySelectorAll('.reveal,.reveal-left,.reveal-right');
+  
+  var ro=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){var el=e.target;var sib=Array.from(el.parentElement.children).filter(function(c){return c.classList.contains('reveal')||c.classList.contains('reveal-left')||c.classList.contains('reveal-right');});setTimeout(function(){el.classList.add('visible');},sib.indexOf(el)*70);ro.unobserve(el);}});},{threshold:0.1});
+  els.forEach(function(el){ro.observe(el);});
+  function updateCount(el){document.getElementById('charCount').textContent=el.value.length;}
+  function handleSubmit(){
+    var fn=document.getElementById('firstName').value.trim();
+    var em=document.getElementById('email').value.trim();
+    var svc=document.getElementById('service').value;
+    var msg=document.getElementById('message').value.trim();
+    if(!fn||!em||!svc||!msg){alert('Please fill in all required fields (marked with *).');return;}
+    var btn=document.getElementById('submitBtn');
+    btn.disabled=true;
+    document.getElementById('submitText').textContent='Sending... ⏳';
+    setTimeout(function(){
+      document.getElementById('formContent').style.display='none';
+
+console.log(document.getElementById('successState'));
+
+      document.getElementById('successState').classList.add('show');
+    },1500);
+  }
+</script>
+<script>
+
+document.getElementById('contactForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  
+  const submitText = document.getElementById('submitText');
+  submitText.textContent = 'Sending...';
+
+  // Replace 'YOUR_PUBLIC_KEY' with your actual EmailJS public key string
+  emailjs.sendForm('service_2uvk2xl', 'template_2060kkp', '#contactForm')
+    .then((response) => {
+      console.log('SUCCESS!', response.status, response.text);
+      window.alert('Message sent successfully! I will get back to you within 24 hours. Thank you for reaching out!');
+      
+      // Reset the form and the button text
+      document.getElementById('contactForm').reset();
+      submitText.textContent = 'Send Message 🚀';
+    }, (error) => {
+      console.log('FAILED...', error);
+      window.alert('Oops! Something went wrong while sending your message. Please try again later or contact me directly at hello@ariasoleil.dev. Thank you for your understanding!');
+      
+      // Reset button text so they can try again
+      submitText.textContent = 'Send Message 🚀';
+    });
+});
+
+
+ </script>
+</body>
+</html>

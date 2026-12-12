@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Aria Soleil — Frontend Developer & Tech Creative</title>
+  <meta name="description" content="Learn about Aria Soleil — a premium frontend developer and UI/UX designer with 4+ years of experience building world-class digital products for global clients." />
+  <meta name="keywords" content="Aria Soleil, frontend developer, UI/UX designer, about, remote developer, React developer, web designer" />
+  <meta name="author" content="Aria Soleil" />
+  <meta property="og:title" content="About Aria Soleil — Frontend Developer" />
+  <meta property="og:description" content="4+ years building premium digital experiences for brands and startups worldwide." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ariasoleil.dev/about.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://ariasoleil.dev/about.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" media="all" />
+  <style>
+    :root{--bg:#07080f;--bg2:#0d0f1c;--bg3:#12152a;--surface:rgba(18,21,42,0.7);--surface2:rgba(255,255,255,0.04);--border:rgba(255,255,255,0.08);--border2:rgba(255,255,255,0.14);--text:#e8eaf0;--text2:#9095b0;--text3:#5a5f7a;--accent:#7c6af7;--accent2:#5eaeff;--accent3:#b06af7;--glow:rgba(124,106,247,0.35);--font-head:'Sora','Segoe UI',system-ui,sans-serif;--font-body:'DM Sans','Segoe UI',system-ui,sans-serif;--font-mono:'DM Mono','Courier New',monospace;--r:16px;--r2:24px;}
+    [data-theme="light"]{--bg:#f4f5fc;--bg2:#ffffff;--bg3:#eceef8;--surface:rgba(255,255,255,0.85);--surface2:rgba(0,0,0,0.03);--border:rgba(0,0,0,0.08);--border2:rgba(0,0,0,0.14);--text:#0e1020;--text2:#555975;--text3:#9095b0;--glow:rgba(124,106,247,0.18);}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    html{scroll-behavior:smooth;}
+    body{font-family:var(--font-body);background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden;transition:background .4s,color .4s;}
+    a{color:inherit;text-decoration:none;}img{display:block;max-width:100%;}ul{list-style:none;}button{cursor:pointer;border:none;background:none;font-family:inherit;}
+    ::-webkit-scrollbar{width:5px;}::-webkit-scrollbar-track{background:var(--bg);}::-webkit-scrollbar-thumb{background:var(--accent);border-radius:99px;}
+    /* LOADER */
+    #loader{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;transition:opacity .6s,visibility .6s;animation:loaderGone 0s 3s forwards;}
+    @keyframes loaderGone{to{opacity:0;visibility:hidden;pointer-events:none;}}
+    #loader.hide{opacity:0;visibility:hidden;pointer-events:none;}
+    .loader-logo{font-family:var(--font-head);font-size:2rem;font-weight:800;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+    .loader-bar{width:180px;height:2px;background:var(--border);border-radius:99px;overflow:hidden;}
+    .loader-fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:99px;animation:fillBar 2s ease-out forwards;}
+    @keyframes fillBar{from{width:0}to{width:100%}}
+    /* NAV */
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:0 5vw;height:68px;display:flex;align-items:center;justify-content:space-between;transition:all .4s;}
+    nav.scrolled{background:rgba(7,8,15,.88);backdrop-filter:blur(22px);border-bottom:1px solid var(--border);}
+    [data-theme="light"] nav.scrolled{background:rgba(244,245,252,.88);}
+    .nav-logo{font-family:var(--font-head);font-size:1.25rem;font-weight:800;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+    .nav-links{display:flex;gap:2rem;align-items:center;}
+    .nav-links a{font-size:.875rem;font-weight:500;color:var(--text2);transition:color .2s;position:relative;}
+    .nav-links a::after{content:'';position:absolute;left:0;bottom:-4px;width:0;height:1.5px;background:var(--accent);transition:width .3s;}
+    .nav-links a:hover,.nav-links a.active{color:var(--text);}
+    .nav-links a:hover::after,.nav-links a.active::after{width:100%;}
+    .nav-right{display:flex;gap:12px;align-items:center;}
+    .theme-btn{width:38px;height:38px;border-radius:50%;background:var(--surface2);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:1rem;transition:all .2s;}
+    .theme-btn:hover{border-color:var(--accent);}
+    .nav-cta{padding:8px 20px;border-radius:99px;background:linear-gradient(135deg,var(--accent),var(--accent3));color:#fff !important;font-size:.875rem;font-weight:600;transition:all .25s;box-shadow:0 0 20px var(--glow);}
+    .nav-cta:hover{transform:translateY(-1px);}
+    .hamburger{display:none;flex-direction:column;gap:5px;width:28px;padding:4px;}
+    .hamburger span{display:block;height:2px;width:100%;background:var(--text);border-radius:2px;}
+    .mobile-menu{display:none;position:fixed;inset:0;z-index:99;background:rgba(7,8,15,.97);backdrop-filter:blur(20px);flex-direction:column;align-items:center;justify-content:center;gap:2rem;}
+    .mobile-menu.open{display:flex;}
+    .mobile-menu a{font-family:var(--font-head);font-size:1.75rem;font-weight:700;color:var(--text2);transition:color .2s;}
+    .mobile-menu a:hover{color:var(--text);}
+    .mob-close{position:absolute;top:24px;right:5vw;font-size:1.5rem;color:var(--text2);}
+    /* AVAIL BAR */
+    .avail-bar{background:linear-gradient(90deg,rgba(74,222,128,.06),rgba(124,106,247,.06));border-bottom:1px solid rgba(74,222,128,.15);padding:9px 5vw;text-align:center;font-size:.82rem;color:var(--text2);display:flex;align-items:center;justify-content:center;gap:8px;margin-top:68px;}
+    .avail-dot{width:7px;height:7px;border-radius:50%;background:#4ade80;animation:pulse 2s infinite;flex-shrink:0;}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+    /* PAGE HERO */
+    .page-hero{padding:80px 5vw 70px;position:relative;overflow:hidden;background:var(--bg);}
+    .hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 20% 50%,rgba(124,106,247,.1) 0%,transparent 70%),radial-gradient(ellipse 50% 40% at 85% 20%,rgba(94,174,255,.07) 0%,transparent 65%);}
+    .hero-grid{position:absolute;inset:0;background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse 80% 80% at center,black 30%,transparent 100%);opacity:.3;}
+    .container{max-width:1200px;margin:0 auto;position:relative;}
+    .breadcrumb{display:flex;align-items:center;gap:8px;font-size:.78rem;color:var(--text3);margin-bottom:1.5rem;font-family:var(--font-mono);}
+    .breadcrumb a{color:var(--accent);}.breadcrumb a:hover{opacity:.7;}
+    .page-title{font-family:var(--font-head);font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;letter-spacing:-1.5px;line-height:1.1;margin-bottom:1.2rem;}
+    .grad{background:linear-gradient(135deg,var(--accent) 20%,var(--accent2) 60%,var(--accent3) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+    .page-sub{font-size:1.05rem;color:var(--text2);max-width:580px;line-height:1.75;}
+    /* SECTIONS */
+    .sec{padding:80px 5vw;}
+    .sec-alt{background:var(--bg2);}
+    .sec-label{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:.78rem;color:var(--accent);font-weight:500;letter-spacing:2px;text-transform:uppercase;margin-bottom:1rem;}
+    .sec-label::before{content:'';display:block;width:28px;height:1.5px;background:var(--accent);}
+    .sec-title{font-family:var(--font-head);font-size:clamp(1.8rem,3.5vw,2.5rem);font-weight:800;letter-spacing:-1px;line-height:1.15;margin-bottom:1rem;}
+    .sec-sub{font-size:1rem;color:var(--text2);max-width:560px;line-height:1.75;margin-bottom:2.5rem;}
+    /* ABOUT INTRO GRID */
+    .intro-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:5rem;align-items:center;}
+    .intro-img{width:100%;aspect-ratio:4/5;border-radius:var(--r2);background:linear-gradient(135deg,var(--bg3),var(--bg2));border:1px solid var(--border2);overflow:hidden;position:relative;display:flex;align-items:flex-end;justify-content:center;}
+    .intro-img-pattern{position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 28px,rgba(124,106,247,.04) 28px,rgba(124,106,247,.04) 29px);}
+    .intro-img-initials{font-family:var(--font-head);font-size:6rem;font-weight:900;color:var(--border2);position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);}
+    .intro-img-bar{position:absolute;bottom:0;left:0;right:0;padding:20px;background:linear-gradient(to top,rgba(7,8,15,.9),transparent);}
+    .intro-img-tag{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--border2);font-size:.82rem;color:var(--text2);}
+    .intro-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:2rem;}
+    .stat-card{padding:20px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);text-align:center;transition:all .2s;}
+    .stat-card:hover{border-color:var(--accent);transform:translateY(-3px);}
+    .stat-num{font-family:var(--font-head);font-size:2rem;font-weight:800;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+    .stat-lbl{font-size:.8rem;color:var(--text2);margin-top:3px;}
+    .intro-text p{color:var(--text2);line-height:1.85;margin-bottom:1.2rem;}
+    .intro-text p strong{color:var(--text);}
+    .intro-text p:last-child{margin-bottom:0;}
+    .btn-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:2rem;}
+    .btn-primary{padding:13px 30px;border-radius:99px;background:linear-gradient(135deg,var(--accent),var(--accent3));color:#fff;font-size:.95rem;font-weight:600;box-shadow:0 0 28px var(--glow);transition:all .25s;display:inline-flex;align-items:center;gap:8px;}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 0 48px var(--glow);}
+    .btn-outline{padding:13px 30px;border-radius:99px;border:1.5px solid var(--border2);color:var(--text);font-size:.95rem;font-weight:600;background:var(--surface2);transition:all .25s;display:inline-flex;align-items:center;gap:8px;}
+    .btn-outline:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px);}
+    /* VALUES */
+    .values-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;}
+    .val-card{padding:28px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r2);transition:all .3s;position:relative;overflow:hidden;}
+    .val-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent2));transform:scaleX(0);transition:transform .3s;transform-origin:left;}
+    .val-card:hover{border-color:var(--border2);transform:translateY(-5px);box-shadow:0 20px 50px rgba(0,0,0,.2);}
+    .val-card:hover::after{transform:scaleX(1);}
+    .val-icon{font-size:2rem;margin-bottom:14px;}
+    .val-title{font-family:var(--font-head);font-size:1rem;font-weight:700;margin-bottom:8px;}
+    .val-desc{font-size:.875rem;color:var(--text2);line-height:1.7;}
+    /* SKILLS FULL */
+    .skills-cols{display:grid;grid-template-columns:1fr 1fr;gap:3rem;}
+    .skill-group-title{font-family:var(--font-head);font-size:1.1rem;font-weight:700;margin-bottom:1.5rem;color:var(--text);}
+    .skill-item{margin-bottom:1.4rem;}
+    .skill-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;}
+    .skill-name{font-size:.875rem;font-weight:500;}
+    .skill-pct{font-size:.75rem;font-family:var(--font-mono);color:var(--accent);}
+    .skill-track{width:100%;height:5px;background:var(--border);border-radius:99px;overflow:hidden;}
+    .skill-fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:99px;width:0;transition:width 1.4s cubic-bezier(.25,.46,.45,.94);}
+    /* TOOLS */
+    .tools-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:14px;}
+    .tool-chip{padding:12px 16px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);text-align:center;font-size:.82rem;font-weight:500;transition:all .2s;cursor:default;}
+    .tool-chip:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px);}
+    .tool-icon{font-size:1.4rem;margin-bottom:6px;}
+    /* JOURNEY */
+    .journey-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
+    .journey-text p{color:var(--text2);line-height:1.85;margin-bottom:1.2rem;}
+    .journey-text p strong{color:var(--text);}
+    .highlight-list{display:flex;flex-direction:column;gap:12px;margin-top:1.5rem;}
+    .hl{display:flex;align-items:flex-start;gap:14px;padding:16px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);transition:border-color .2s;}
+    .hl:hover{border-color:var(--accent);}
+    .hl-icon{font-size:1.2rem;flex-shrink:0;margin-top:1px;}
+    .hl-body strong{display:block;font-size:.9rem;font-weight:600;margin-bottom:2px;}
+    .hl-body span{font-size:.82rem;color:var(--text2);}
+    .fact-card{padding:28px;background:var(--surface);border:1px solid var(--border2);border-radius:var(--r2);margin-bottom:16px;transition:all .2s;}
+    .fact-card:hover{border-color:var(--accent);transform:translateX(4px);}
+    .fact-num{font-family:var(--font-head);font-size:2.5rem;font-weight:900;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:4px;}
+    .fact-label{font-size:.875rem;color:var(--text2);}
+    /* TESTIMONIALS */
+    .testi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px;}
+    .testi-card{padding:28px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r2);transition:all .3s;position:relative;}
+    .testi-card::before{content:'"';position:absolute;top:14px;right:20px;font-size:4rem;line-height:1;color:var(--border);font-family:var(--font-head);font-weight:900;}
+    .testi-card:hover{border-color:var(--accent);transform:translateY(-4px);box-shadow:0 18px 48px var(--glow);}
+    .stars{display:flex;gap:3px;margin-bottom:14px;}.star{color:#fbbf24;font-size:.9rem;}
+    .testi-text{font-size:.9rem;color:var(--text2);line-height:1.8;margin-bottom:18px;}
+    .testi-author{display:flex;align-items:center;gap:12px;}
+    .author-av{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1rem;font-weight:700;color:#fff;flex-shrink:0;}
+    .author-name{font-size:.88rem;font-weight:600;}
+    .author-role{font-size:.78rem;color:var(--text2);}
+    /* CTA BAND */
+    .cta-band{padding:80px 5vw;background:var(--bg);text-align:center;}
+    .cta-box{max-width:1200px;margin:0 auto;padding:64px;background:var(--surface);border:1px solid var(--border2);border-radius:var(--r2);background-image:radial-gradient(ellipse 60% 70% at 50% 50%,rgba(124,106,247,.1) 0%,transparent 70%);}
+    .cta-box h2{font-family:var(--font-head);font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;letter-spacing:-.5px;margin-bottom:1rem;}
+    .cta-box p{color:var(--text2);max-width:480px;margin:0 auto 2rem;line-height:1.75;}
+    /* FOOTER */
+    footer{background:var(--bg2);border-top:1px solid var(--border);padding:60px 5vw 36px;}
+    .foot-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem;}
+    .foot-brand-p{font-size:.875rem;color:var(--text2);line-height:1.7;max-width:260px;margin-top:12px;}
+    .foot-socials{display:flex;gap:10px;margin-top:18px;}
+    .soc-link{width:36px;height:36px;border-radius:50%;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--text2);background:var(--surface2);transition:all .25s;}
+    .soc-link:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px);}
+    .foot-col h4{font-size:.875rem;font-weight:700;margin-bottom:14px;}
+    .foot-col ul{display:flex;flex-direction:column;gap:9px;}
+    .foot-col ul li a{font-size:.85rem;color:var(--text2);transition:color .2s;}.foot-col ul li a:hover{color:var(--accent);}
+    .foot-bottom{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding-top:1.5rem;border-top:1px solid var(--border);font-size:.8rem;color:var(--text3);}
+    /* REVEAL ANIM */
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s;}
+    .reveal.visible{opacity:1;transform:translateY(0);}
+    .reveal-left{opacity:0;transform:translateX(-28px);transition:opacity .7s,transform .7s;}
+    .reveal-left.visible{opacity:1;transform:translateX(0);}
+    .reveal-right{opacity:0;transform:translateX(28px);transition:opacity .7s,transform .7s;}
+    .reveal-right.visible{opacity:1;transform:translateX(0);}
+    /* RESPONSIVE */
+    @media(max-width:1024px){.intro-grid{grid-template-columns:1fr;}.intro-img{aspect-ratio:16/7;}.journey-grid{grid-template-columns:1fr;}.skills-cols{grid-template-columns:1fr;}.foot-grid{grid-template-columns:1fr 1fr;}}
+    @media(max-width:768px){.sec{padding:60px 5vw;}.nav-links{display:none;}.hamburger{display:flex;}.values-grid{grid-template-columns:1fr;}.testi-grid{grid-template-columns:1fr;}.cta-box{padding:36px 24px;}.foot-grid{grid-template-columns:1fr;gap:2rem;}.foot-bottom{flex-direction:column;gap:8px;text-align:center;}}
+    @media(max-width:480px){.page-title{font-size:2rem;}.intro-stats{grid-template-columns:1fr 1fr;}}
+  </style>
+</head>
+<body>
+<div id="loader"><div class="loader-logo">ORJI PATIENCE WILLIAMS/</div><div class="loader-bar"><div class="loader-fill"></div></div></div>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mob-close" id="mobClose">✕</button>
+  <a href="{% url 'home' %}" onclick="closeMob()">Home</a>
+  <a href="{% url 'about' %}" onclick="closeMob()">About</a>
+  <a href="{% url 'service' %}" onclick="closeMob()">Services</a>
+  <a href="{% url 'experience' %}" onclick="closeMob()">Experience</a>
+  <a href="{% url 'mywork' %}" onclick="closeMob()">My Work</a>
+  <a href="{% url 'blog' %}" onclick="closeMob()">Blog</a>
+  <a href="{% url 'contact' %}" onclick="closeMob()">Contact</a>
+</div>
+
+<nav id="navbar">
+  <a class="nav-logo" href="{% url 'home' %}">Aria<span style="color:var(--accent2)">.</span>Soleil</a>
+  <div class="nav-links">
+    <a href="{% url 'home' %}">Home</a>
+    <a href="{% url 'about' %}" class="active">About</a>
+    <a href="{% url 'service' %}">Services</a>
+    <a href="{% url 'experience' %}">Experience</a>
+    <a href="{% url 'mywork' %}">My Work</a>
+    <a href="{% url 'blog' %}">Blog</a>
+    <a href="{% url 'contact' %}">Contact</a>
+  </div>
+  <div class="nav-right">
+    <button class="theme-btn" id="themeToggle">🌙</button>
+    <a href="{% url 'contact' %}" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="avail-bar"><span class="avail-dot"></span><strong style="color:var(--text)">Available for remote work</strong> — Open to full-time, part-time &amp; freelance roles worldwide</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>About</span></div>
+    <h1 class="page-title">Meet the Developer<br>Behind the <span class="grad">Magic</span></h1>
+    <p class="page-sub">I'm Aria Soleil — a frontend developer, UI/UX designer, and tech creative on a mission to build premium digital experiences that make people stop and say <em>"wow."</em></p>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section class="sec">
+  <div class="container">
+    <div class="intro-grid">
+      <div class="reveal-left">
+        <div class="intro-img">
+          <div class="intro-img-pattern"></div>
+          <div class="intro-img-initials">AS</div>
+          <div class="intro-img-bar">
+            <div class="intro-img-tag"><span class="avail-dot"></span> Available for new projects</div>
+          </div>
+        </div>
+        <div class="intro-stats">
+          <div class="stat-card"><div class="stat-num">4+</div><div class="stat-lbl">Years in Tech</div></div>
+          <div class="stat-card"><div class="stat-num">47+</div><div class="stat-lbl">Projects Built</div></div>
+          <div class="stat-card"><div class="stat-num">35+</div><div class="stat-lbl">Happy Clients</div></div>
+          <div class="stat-card"><div class="stat-num">12</div><div class="stat-lbl">Countries Served</div></div>
+        </div>
+      </div>
+      <div class="intro-text reveal-right">
+        <div class="sec-label">My Story</div>
+        <h2 class="sec-title">From Curiosity to <span class="grad">Craft</span></h2>
+        <p>Hi! I'm <strong>Aria Soleil</strong> — a frontend developer and digital creative who builds beautiful, high-performing websites and web applications for brands, startups, and entrepreneurs across the globe.</p>
+        <p>My tech journey started with a simple question: <strong>"How do websites actually work?"</strong> That curiosity turned into an obsession with HTML, CSS, and JavaScript — and eventually led me down the rabbit hole of React, UI/UX design, and full-scale digital product development.</p>
+        <p>What began as a personal fascination became a professional calling. Over the past <strong>4+ years</strong>, I've helped dozens of businesses build their online presence — from sleek one-page landing sites to complex multi-section web applications — always bringing the same attention to detail and passion for quality.</p>
+        <p>I believe the best digital products are born at the intersection of <strong>clean code, thoughtful design, and user empathy</strong>. That belief drives every line of code I write and every pixel I place.</p>
+        <p>When I'm not coding, I'm exploring design trends, contributing to developer communities, and obsessively analyzing UX patterns on websites I love — because great work is never accidental.</p>
+        <div class="btn-row">
+          <a href="mywork.html" class="btn-primary">View My Work ✨</a>
+          <a href="contact.html" class="btn-outline">Let's Collaborate →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="sec sec-alt">
+  <div class="container">
+    <div class="sec-label reveal">My Core Values</div>
+    <h2 class="sec-title reveal">What I Stand For</h2>
+    <p class="sec-sub reveal">These aren't buzzwords — they're the principles I bring to every project, every client, and every line of code.</p>
+    <div class="values-grid">
+      <div class="val-card reveal"><div class="val-icon">🎯</div><h3 class="val-title">Excellence Over Everything</h3><p class="val-desc">I don't ship mediocre work. Every project I touch goes through rigorous quality checks — from pixel-level design consistency to clean, well-structured code that performs and scales.</p></div>
+      <div class="val-card reveal"><div class="val-icon">🤝</div><h3 class="val-title">Client Partnership</h3><p class="val-desc">I treat your project like it's my own. Your goals, your vision, your success — these are the north star of every decision I make. I'm a collaborator, not just a contractor.</p></div>
+      <div class="val-card reveal"><div class="val-icon">🚀</div><h3 class="val-title">Continuous Growth</h3><p class="val-desc">The web evolves fast, and so do I. I invest time every week in learning new tools, patterns, and technologies so my clients always benefit from modern, forward-thinking solutions.</p></div>
+      <div class="val-card reveal"><div class="val-icon">💡</div><h3 class="val-title">Creative Problem-Solving</h3><p class="val-desc">Every project brings unique challenges. I thrive on finding elegant, creative solutions — whether it's a complex UI interaction, a performance bottleneck, or a design system challenge.</p></div>
+      <div class="val-card reveal"><div class="val-icon">⏱️</div><h3 class="val-title">Time Is Sacred</h3><p class="val-desc">Deadlines are commitments, not suggestions. I build realistic timelines, communicate proactively, and deliver on schedule — because your launch date matters as much to me as it does to you.</p></div>
+      <div class="val-card reveal"><div class="val-icon">🌍</div><h3 class="val-title">Global Mindset</h3><p class="val-desc">Having worked with clients across 12+ countries, I understand that great digital products transcend geography. I build for global users and thrive in cross-cultural remote environments.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="sec">
+  <div class="container">
+    <div class="sec-label reveal">Technical Skills</div>
+    <h2 class="sec-title reveal">My Full Skill Stack</h2>
+    <p class="sec-sub reveal">A deep, well-rounded toolkit built through years of hands-on project work and continuous self-development.</p>
+    <div class="skills-cols" id="skillsSection">
+      <div>
+        <div class="skill-group-title">🖥️ Frontend Development</div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">HTML5 / Semantic Markup</span><span class="skill-pct">95%</span></div><div class="skill-track"><div class="skill-fill" data-w="95"></div></div></div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">CSS3 / SCSS / Animations</span><span class="skill-pct">92%</span></div><div class="skill-track"><div class="skill-fill" data-w="92"></div></div></div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">JavaScript (ES6+)</span><span class="skill-pct">88%</span></div><div class="skill-track"><div class="skill-fill" data-w="88"></div></div></div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">React.js</span><span class="skill-pct">85%</span></div><div class="skill-track"><div class="skill-fill" data-w="85"></div></div></div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">Tailwind CSS</span><span class="skill-pct">90%</span></div><div class="skill-track"><div class="skill-fill" data-w="90"></div></div></div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">Responsive / Mobile-First Design</span><span class="skill-pct">95%</span></div><div class="skill-track"><div class="skill-fill" data-w="95"></div></div></div>
+        <div class="skill-group-title" style="margin-top:2rem;">🔧 Tools & Workflow</div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">Git / GitHub</span><span class="skill-pct">88%</span></div><div class="skill-track"><div class="skill-fill" data-w="88"></div></div></div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">REST API Integration</span><span class="skill-pct">80%</span></div><div class="skill-track"><div class="skill-fill" data-w="80"></div></div></div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">Firebase</span><span class="skill-pct">75%</span></div><div class="skill-track"><div class="skill-fill" data-w="75"></div></div></div>
+      </div>
+      <div>
+        <div class="skill-group-title">🎨 Design</div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">UI/UX Design</span><span class="skill-pct">85%</span></div><div class="skill-track"><div class="skill-fill" data-w="85"></div></div></div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">Figma / Prototyping</span><span class="skill-pct">85%</span></div><div class="skill-track"><div class="skill-fill" data-w="85"></div></div></div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">Design Systems & Tokens</span><span class="skill-pct">80%</span></div><div class="skill-track"><div class="skill-fill" data-w="80"></div></div></div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">Wireframing & User Flows</span><span class="skill-pct">82%</span></div><div class="skill-track"><div class="skill-fill" data-w="82"></div></div></div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">Brand Identity</span><span class="skill-pct">75%</span></div><div class="skill-track"><div class="skill-fill" data-w="75"></div></div></div>
+        <div class="skill-group-title" style="margin-top:2rem;">📈 Growth & Visibility</div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">SEO Optimization</span><span class="skill-pct">80%</span></div><div class="skill-track"><div class="skill-fill" data-w="80"></div></div></div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">Web Performance (Core Web Vitals)</span><span class="skill-pct">82%</span></div><div class="skill-track"><div class="skill-fill" data-w="82"></div></div></div>
+        <div class="skill-item"><div class="skill-meta"><span class="skill-name">Accessibility (WCAG)</span><span class="skill-pct">78%</span></div><div class="skill-track"><div class="skill-fill" data-w="78"></div></div></div>
+      </div>
+    </div>
+    <div style="margin-top:3rem;">
+      <div class="skill-group-title reveal">🛠️ Technologies & Tools</div>
+      <div class="tools-grid">
+        <div class="tool-chip reveal"><div class="tool-icon">⚛️</div>React</div>
+        <div class="tool-chip reveal"><div class="tool-icon">💨</div>Tailwind</div>
+        <div class="tool-chip reveal"><div class="tool-icon">🎨</div>Figma</div>
+        <div class="tool-chip reveal"><div class="tool-icon">🔥</div>Firebase</div>
+        <div class="tool-chip reveal"><div class="tool-icon">🐙</div>GitHub</div>
+        <div class="tool-chip reveal"><div class="tool-icon">📦</div>Vite</div>
+        <div class="tool-chip reveal"><div class="tool-icon">🌐</div>HTML5</div>
+        <div class="tool-chip reveal"><div class="tool-icon">🎭</div>CSS3</div>
+        <div class="tool-chip reveal"><div class="tool-icon">⚡</div>JavaScript</div>
+        <div class="tool-chip reveal"><div class="tool-icon">🗺️</div>VS Code</div>
+        <div class="tool-chip reveal"><div class="tool-icon">📱</div>Responsive</div>
+        <div class="tool-chip reveal"><div class="tool-icon">🔍</div>SEO Tools</div>
+        <div class="tool-chip reveal"><div class="tool-icon">📊</div>Analytics</div>
+        <div class="tool-chip reveal"><div class="tool-icon">🤝</div>Slack</div>
+        <div class="tool-chip reveal"><div class="tool-icon">📋</div>Notion</div>
+        <div class="tool-chip reveal"><div class="tool-icon">🚀</div>Netlify</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section class="sec sec-alt">
+  <div class="container">
+    <div class="journey-grid">
+      <div class="reveal-left">
+        <div class="sec-label">My Journey</div>
+        <h2 class="sec-title">The Path That <span class="grad">Shaped Me</span></h2>
+        <div class="journey-text">
+          <p>My development journey started in 2019 when I stumbled across a YouTube tutorial on building a website. Within hours, I was completely hooked — the idea that a few lines of code could create something visual and interactive felt like magic.</p>
+          <p>I dove deep into <strong>freeCodeCamp, The Odin Project, and countless documentation pages</strong>, building project after project. My first professional freelance project came in 2021 — a small business website for a local bakery — and seeing a real client use something I built changed everything.</p>
+          <p>From there, I joined a digital agency, worked in agile teams, collaborated with international clients, and grew from a junior dev to leading frontend delivery on complex projects. Today, I combine technical depth with a strong design eye to deliver experiences that are both beautiful and technically excellent.</p>
+        </div>
+        <div class="highlight-list">
+          <div class="hl"><span class="hl-icon">🎓</span><div class="hl-body"><strong>Self-Taught &amp; Agency-Trained</strong><span>Combined self-learning with real agency experience for a well-rounded foundation</span></div></div>
+          <div class="hl"><span class="hl-icon">🌍</span><div class="hl-body"><strong>Global Client Experience</strong><span>Projects delivered for clients in USA, UK, Canada, Germany, Australia, Sweden and more</span></div></div>
+          <div class="hl"><span class="hl-icon">💼</span><div class="hl-body"><strong>Multi-Industry Expertise</strong><span>E-commerce, fintech, legal, healthcare, education, food delivery — diverse sector knowledge</span></div></div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="fact-card"><div class="fact-num">47+</div><div class="fact-label">Projects completed across 5 categories: landing pages, dashboards, business sites, e-commerce, and web apps.</div></div>
+        <div class="fact-card"><div class="fact-num">35+</div><div class="fact-label">Satisfied clients from 12 countries who've trusted me with their most important digital assets.</div></div>
+        <div class="fact-card"><div class="fact-num">100%</div><div class="fact-label">Remote collaboration readiness — I've built my entire workflow around async, distributed team success.</div></div>
+        <div class="fact-card"><div class="fact-num">5★</div><div class="fact-label">Average client rating across platforms, with dozens of 5-star reviews from global clients.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec">
+  <div class="container">
+    <div class="sec-label reveal center" style="justify-content:center;">Client Words</div>
+    <h2 class="sec-title reveal" style="text-align:center;">What My Clients Say</h2>
+    <p class="sec-sub reveal" style="text-align:center;margin:0 auto 3rem;">The most rewarding part of my work is hearing how it impacts real businesses and real people.</p>
+    <div class="testi-grid">
+      <div class="testi-card reveal"><div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><p class="testi-text">"Aria is the most talented developer I've worked with. She understood our brand instantly and built something far better than I imagined. Our website went from embarrassing to award-worthy overnight."</p><div class="testi-author"><div class="author-av" style="background:linear-gradient(135deg,var(--accent),var(--accent3))">JM</div><div><div class="author-name">James Morrison</div><div class="author-role">CEO, Nexaflow Inc. · 🇺🇸 USA</div></div></div></div>
+      <div class="testi-card reveal"><div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><p class="testi-text">"Professional, creative, and incredibly fast. Aria delivered our full e-commerce redesign in 2 weeks. She's our permanent go-to developer for everything frontend. Simply the best."</p><div class="testi-author"><div class="author-av" style="background:linear-gradient(135deg,#0ea5e9,#06b6d4)">SK</div><div><div class="author-name">Sophie Klein</div><div class="author-role">Founder, Velvet Boutique · 🇩🇪 Germany</div></div></div></div>
+      <div class="testi-card reveal"><div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><p class="testi-text">"Aria redesigned our entire platform and user engagement skyrocketed. She brought both technical excellence and genuine design thinking. Working with her feels like having a co-founder."</p><div class="testi-author"><div class="author-av" style="background:linear-gradient(135deg,#10b981,#059669)">TC</div><div><div class="author-name">Tariq Chen</div><div class="author-role">CTO, AnalytiX Pro · 🇨🇦 Canada</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div class="cta-box reveal">
+    <h2>Ready to Work Together?</h2>
+    <p>I'm currently open to new remote projects and full-time opportunities. Let's build something remarkable.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+      <a href="contact.html" class="btn-primary">Start a Project ✨</a>
+      <a href="mywork.html" class="btn-outline">See My Work →</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="foot-grid">
+    <div><a class="nav-logo" href="index.html">Aria<span style="color:var(--accent2)">.</span>Soleil</a><p class="foot-brand-p">Building premium digital experiences for brands, startups &amp; businesses worldwide.</p><div class="foot-socials"><a href="#" class="soc-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.4.6.1.82-.26.82-.58v-2.02c-3.34.72-4.04-1.61-4.04-1.61-.54-1.38-1.32-1.75-1.32-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.48 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.05.14 3 .4 2.28-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></a><a href="#" class="soc-link"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.86-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45z"/></svg></a><a href="mailto:hello@ariasoleil.dev" class="soc-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></a></div></div>
+    <div class="foot-col"><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="experience.html">Experience</a></li><li><a href="mywork.html">My Work</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="foot-col"><h4>Services</h4><ul><li><a href="services.html">Frontend Dev</a></li><li><a href="services.html">UI/UX Design</a></li><li><a href="services.html">Landing Pages</a></li><li><a href="services.html">Business Websites</a></li><li><a href="services.html">E-commerce</a></li><li><a href="services.html">Website Redesign</a></li></ul></div>
+    <div class="foot-col"><h4>Connect</h4><ul><li><a href="mailto:hello@ariasoleil.dev">hello@ariasoleil.dev</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">GitHub</a></li><li><a href="#">Twitter / X</a></li><li><a href="#">Upwork</a></li><li><a href="#">Download CV</a></li></ul></div>
+  </div>
+  <div class="foot-bottom"><span>© 2025 <span style="color:var(--accent)">Aria Soleil</span>. All rights reserved.</span><span>Crafted with <span style="color:var(--accent)">♥</span> and strong coffee ☕</span></div>
+</footer>
+
+<script>
+  function hideL(){var l=document.getElementById('loader');if(l)l.classList.add('hide');}
+  document.addEventListener('DOMContentLoaded',function(){setTimeout(hideL,1600);});
+  setTimeout(hideL,2500);
+  var nav=document.getElementById('navbar');
+  window.addEventListener('scroll',function(){if(nav)nav.classList.toggle('scrolled',window.scrollY>20);});
+  document.getElementById('hamburger').addEventListener('click',function(){document.getElementById('mobileMenu').classList.add('open');});
+  document.getElementById('mobClose').addEventListener('click',function(){document.getElementById('mobileMenu').classList.remove('open');});
+  function closeMob(){document.getElementById('mobileMenu').classList.remove('open');}
+  var tb=document.getElementById('themeToggle');var th='dark';
+  tb.addEventListener('click',function(){th=th==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',th);tb.textContent=th==='dark'?'🌙':'☀️';});
+  var els=document.querySelectorAll('.reveal,.reveal-left,.reveal-right');
+  var ro=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){var el=e.target;var siblings=Array.from(el.parentElement.children).filter(function(c){return c.classList.contains('reveal')||c.classList.contains('reveal-left')||c.classList.contains('reveal-right');});var d=siblings.indexOf(el)*70;setTimeout(function(){el.classList.add('visible');},d);ro.unobserve(el);}});},{threshold:0.1});
+  els.forEach(function(el){ro.observe(el);});
+  var skillsDone=false;
+  var so=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting&&!skillsDone){skillsDone=true;document.querySelectorAll('.skill-fill').forEach(function(bar){var w=bar.getAttribute('data-w');setTimeout(function(){bar.style.width=w+'%';},200);});so.unobserve(e.target);}});},{threshold:0.2});
+  var ss=document.getElementById('skillsSection');if(ss)so.observe(ss);
+</script>
+</body>
+</html>

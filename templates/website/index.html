@@ -1,0 +1,1427 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orji Patience.w — Frontend Developer & Tech Creative</title>
+  <meta name="description" content="Premium frontend developer portfolio — building modern digital experiences for brands, startups, and businesses. Available for remote opportunities worldwide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" media="all" />
+  <!-- <link rel="stylesheet" href="main.css"> -->
+ <link rel="stylesheet" href="{% static 'style.css' %}">
+  <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "vgZYuF3Jig065QDAq",
+      });
+   })();
+</script>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-logo">ORJI PATIENCE WILLIAMS/</div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="{% url 'about' %}" onclick="closeMobile()">About</a>
+  <a href="{% url 'mywork' %}" onclick="closeMobile()">Projects</a>
+  <a href="{% url 'experience' %}" onclick="closeMobile()">Experience</a>
+  <a href="{% url 'service' %}" onclick="closeMobile()">Services</a>
+  <a href="{% url 'contact' %}" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="nav-logo" href="{% url 'home' %}">ORJI<span style="color:var(--accent2)"></span>PATIENCE. W</a>
+  <div class="nav-links">
+    <a href="{% url 'about' %}">About</a>
+    <a href="{% url 'mywork' %}">Projects</a>
+    <a href="{% url 'experience' %}">Experience</a>
+    <a href="{% url 'service' %}">Services</a>
+    <a href="{% url 'contact' %}">Contact</a>
+  </div>
+  <div class="nav-right">
+    <button class="theme-btn" id="themeToggle" title="Toggle theme">🌙</button>
+    <a href="{% url 'contact' %}" class="nav-links nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- AVAILABILITY BAR -->
+<div class="avail-bar" style="margin-top:68px;">
+  <span class="dot"></span>
+  <strong>Available for new remote projects</strong> — Open to full-time, part-time & freelance roles worldwide
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Frontend Developer & Tech Creative
+      </div>
+      <h1 class="hero-h1">
+        Building<br>
+        <span class="gradient-text">
+          <span class="typing-wrap">
+            <span id="typingText">modern digital</span>
+            <span class="typing-cursor"></span>
+          </span>
+        </span><br>
+        experiences.
+      </h1>
+      <p class="hero-sub">
+        For <strong>brands, startups & businesses</strong> across the globe. Specializing in frontend development, UI/UX design, and seamless remote collaboration.
+      </p>
+      <div class="hero-tags">
+        <span class="hero-tag">⚛️ Frontend Dev</span>
+        <!-- <span class="hero-tag">🎨 UI/UX Design</span> -->
+        <span class="hero-tag">📱 Responsive Web</span>
+        <span class="hero-tag">🌍 Remote Ready</span>
+        <span class="hero-tag">🚀 Bussiness / Company Registeration</span>
+      </div>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">✨ Hire Me</a>
+        <a href="#projects" class="btn-outline">View Projects →</a>
+         <a href="img/ORJI PATIENCE WILLIAMS customer support .pdf" class="btn-outline" download>Download CV →</a>
+      </div>
+      <div class="hero-socials">
+    <a href="https://github.com/stavyTech"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="social-link"
+   title="GitHub">
+
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="pointer-events:none;">
+        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.4.6.1.82-.26.82-.58v-2.02c-3.34.72-4.04-1.61-4.04-1.61-.54-1.38-1.32-1.75-1.32-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.48 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.05.14 3 .4 2.28-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
+    </svg>
+
+</a>
+        <a href="https://www.linkedin.com/in/orji-patience-williams-1a086728a/" class="social-link" title="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.86-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46C23.2 24 24 23.23 24 22.28V1.72C24 .77 23.2 0 22.23 0z"/></svg>
+        </a>
+
+         <a href="https://wa.me/2348147599784" class="social-link" title="Whatsapp">
+         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .13 5.36.13 11.93c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.93 11.93 0 0 0 5.77 1.47h.01c6.57 0 11.93-5.36 11.93-11.93 0-3.19-1.24-6.19-3.48-8.41zM12.07 21.8a9.88 9.88 0 0 1-5.03-1.37l-.36-.21-3.73.98.99-3.64-.23-.37a9.86 9.86 0 1 1 8.36 4.61zm5.42-7.39c-.3-.15-1.77-.87-2.05-.97-.27-.1-.47-.15-.67.15s-.77.97-.94 1.17c-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.08 4.48.71.31 1.27.49 1.71.63.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.69.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+</svg>
+        </a>
+        <!-- <a href="mailto:hello@ariasoleil.dev" class="social-link" title="Email">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a> -->
+
+         <a href="https://twitter.com/stavytech/" class="social-link" title="Twitter / X">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/willi_fav/" class="social-link" title="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M7.75 2C4.57 2 2 4.57 2 7.75v8.5C2 19.43 4.57 22 7.75 22h8.5C19.43 22 22 19.43 22 16.25v-8.5C22 4.57 19.43 2 16.25 2h-8.5zm0 2h8.5A3.75 3.75 0 0 1 20 7.75v8.5A3.75 3.75 0 0 1 16.25 20h-8.5A3.75 3.75 0 0 1 4 16.25v-8.5A3.75 3.75 0 0 1 7.75 4zM17 5.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/>
+    </svg>
+        </a>
+
+           <a href="https://web.facebook.com/patience.williams.562329" class="social-link" title="facebook / F">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.7V4.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.4V11H8v3h2.6v8h2.9z"/>
+</svg>
+        </a>
+
+        
+      </div>
+    </div>
+
+    <!-- Hero Visual -->
+    <div class="hero-visual">
+      <div class="hero-avatar-wrap">
+        <div class="hero-avatar-bg"></div>
+        <div class="hero-avatar-bg2"></div>
+        <div class="hero-avatar">
+          <div class="hero-avatar-inner">
+            <!-- SVG female figure -->
+             
+<img src="{% static 'images/about.png' %}" alt="About me">
+
+             <!-- <img src="img/about.png" alt=""> -->
+            <!-- <svg class="hero-avatar-fig" viewBox="0 0 120 180" fill="none" xmlns="http://www.w3.org/2000/svg"> -->
+              <!-- Body glow -->
+              <!-- <ellipse cx="60" cy="180" rx="50" ry="20" fill="rgba(124,106,247,0.3)"/> -->
+              <!-- Legs -->
+              <!-- <rect x="44" y="130" width="14" height="55" rx="7" fill="#1a1660"/>
+              <rect x="62" y="130" width="14" height="55" rx="7" fill="#1a1660"/> -->
+              <!-- Torso -->
+              <rect x="36" y="72" width="48" height="65" rx="10" fill="#2a2080"/>
+              <!-- Shirt highlight -->
+              <rect x="36" y="72" width="48" height="20" rx="10" fill="#3730a3" opacity="0.6"/>
+              <!-- Arms -->
+              <rect x="18" y="74" width="18" height="45" rx="9" fill="#2a2080"/>
+              <rect x="84" y="74" width="18" height="45" rx="9" fill="#2a2080"/>
+              <!-- Neck -->
+              <rect x="51" y="55" width="18" height="22" rx="9" fill="#e8c9a8"/>
+              <!-- Head -->
+              <ellipse cx="60" cy="42" rx="26" ry="28" fill="#e8c9a8"/>
+              <!-- Hair -->
+              <ellipse cx="60" cy="18" rx="28" ry="16" fill="#1a0a2e"/>
+              <path d="M34 30 Q30 55 28 70" stroke="#1a0a2e" stroke-width="10" stroke-linecap="round" fill="none"/>
+              <path d="M86 30 Q90 55 92 70" stroke="#1a0a2e" stroke-width="10" stroke-linecap="round" fill="none"/>
+              <!-- Face features -->
+              <ellipse cx="52" cy="43" rx="4" ry="5" fill="white"/>
+              <ellipse cx="68" cy="43" rx="4" ry="5" fill="white"/>
+              <circle cx="52" cy="44" r="2.5" fill="#1a0a2e"/>
+              <circle cx="68" cy="44" r="2.5" fill="#1a0a2e"/>
+              <circle cx="53" cy="43" r="1" fill="white"/>
+              <circle cx="69" cy="43" r="1" fill="white"/>
+              <!-- Subtle smile -->
+              <path d="M54 55 Q60 60 66 55" stroke="#c47f6b" stroke-width="2" stroke-linecap="round" fill="none"/>
+              <!-- Laptop in hands -->
+              <rect x="30" y="108" width="60" height="35" rx="4" fill="#0f172a" stroke="rgba(124,106,247,0.5)" stroke-width="1.5"/>
+              <rect x="34" y="112" width="52" height="24" rx="2" fill="#1e3a5f"/>
+              <!-- Code lines on laptop -->
+              <rect x="37" y="116" width="20" height="2" rx="1" fill="rgba(124,106,247,0.8)"/>
+              <rect x="37" y="121" width="30" height="2" rx="1" fill="rgba(94,174,255,0.6)"/>
+              <rect x="37" y="126" width="15" height="2" rx="1" fill="rgba(74,222,128,0.6)"/>
+              <rect x="37" y="131" width="25" height="2" rx="1" fill="rgba(124,106,247,0.5)"/>
+            </svg>
+            <div class="avatar-glow"></div>
+          </div>
+        </div>
+
+        <!-- Floating cards -->
+        <div class="floating-card float-card1">
+          <div class="fc-label">Performance</div>
+          <div class="fc-row">
+            <div>
+              <div class="fc-value"><span class="green">98</span>/100</div>
+            </div>
+            <div class="fc-bar-wrap"><div class="fc-bar" style="width:98%"></div></div>
+          </div>
+        </div>
+
+        <div class="floating-card float-card2">
+          <div class="fc-label">Projects Delivered</div>
+          <div class="fc-value"><span class="blue">10+</span> ✨</div>
+        </div>
+
+        <div class="floating-card float-card3">
+          <div class="fc-label">Response Time</div>
+          <div class="fc-value"> <span class="green">2h</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ COUNTERS ═══ -->
+<div class="counter-section">
+  <div class="counters-wrap">
+    <div class="counter-item reveal">
+      <div class="counter-num" data-target="10">0</div>
+      <div class="counter-label">Projects Completed</div>
+    </div>
+    <div class="counter-item reveal">
+      <div class="counter-num" data-target="10">0</div>
+      <div class="counter-label">Happy Clients</div>
+    </div>
+    <div class="counter-item reveal">
+      <div class="counter-num" data-target="2">0</div>
+      <div class="counter-label">Years Experience</div>
+    </div>
+    <div class="counter-item reveal">
+      <div class="counter-num" data-target="0">0</div>
+      <div class="counter-label">Countries Served</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal-left">
+        <div class="about-img-wrap">
+          <div class="about-img">
+            <div class="about-img-pattern"> <img src="{% static 'images/hero.png' %}" alt="About me"></div>
+            <div class="about-img-text"><img src="{% static 'images/about.png' %}" alt="About me"></div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-num">2+</div>
+              <div class="stat-label">Years in Tech</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">10+</div>
+              <div class="stat-label">Projects Built</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">100%</div>
+              <div class="stat-label">Remote Ready</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">5★</div>
+              <div class="stat-label">Client Rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="section-label">About Me</div>
+        <h2 class="section-title">Turning ideas into<br><span style="background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent">beautiful digital realities</span></h2>
+        <div class="about-text">
+    <p>
+Hi! I’m <strong>Orji Patience Williams</strong> — a Frontend Developer, Virtual Assistant, and Founder of <strong>STAVY-TECH</strong>. I specialize in building user-friendly websites, delivering efficient digital support, and helping businesses establish a strong and credible online presence.
+</p>
+
+<p>
+My journey began with a deep curiosity about how websites work, which grew into a professional path in web development and digital services. Today, I work with startups, entrepreneurs, and small businesses to design and develop modern websites, launch digital solutions, and support business growth.
+</p>
+
+<p>
+I specialize in building <strong>responsive frontend websites</strong>, creating pixel-perfect and accessible user interfaces, and writing clean, maintainable code. I am also experienced in providing business support services, including CAC registration processes such as business name registration, company incorporation, NGO registration, post-incorporation services, and annual returns filing.
+</p>
+
+<p>
+My goal is to help individuals and businesses build strong digital foundations and ensure proper business compliance. I am committed to delivering reliable, high-quality solutions that support growth, professionalism, and long-term success.
+</p>
+        </div>
+        <div class="about-highlights">
+          <div class="hl-item">
+            <span class="hl-icon">🌍</span>
+            <div class="hl-body">
+              <strong>Remote Collaboration Expert</strong>
+              <span>Experienced working with international clients across multiple timezones</span>
+            </div>
+          </div>
+          <div class="hl-item">
+            <span class="hl-icon">⚡</span>
+            <div class="hl-body">
+              <strong>Fast Delivery, Zero Compromise</strong>
+              <span>I deliver quality work on schedule without cutting corners on design or code</span>
+            </div>
+          </div>
+          <div class="hl-item">
+            <span class="hl-icon">💬</span>
+            <div class="hl-body">
+              <strong>Clear Communication</strong>
+              <span>Regular updates, transparent process, and fast response times — always</span>
+            </div>
+          </div>
+        </div>
+        <a href="#contact.html" class="btn-primary" style="display:inline-flex">Let's Work Together →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SKILLS ═══ -->
+<section id="skills">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="section-label">Technical Skills</div>
+      <h2 class="section-title">My Toolkit &amp; Expertise</h2>
+      <p class="section-sub">A curated set of technologies I've mastered to build modern, scalable, and beautiful digital products.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card reveal" data-level="95">
+        <div class="skill-icon">🌐</div>
+        <div class="skill-name">HTML5</div>
+        <div class="skill-level">Advanced · 80%</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-w="80"></div></div>
+      </div>
+      <div class="skill-card reveal" data-level="90">
+        <div class="skill-icon">🎨</div>
+        <div class="skill-name">CSS3</div>
+        <div class="skill-level">Intermediate · 60%</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-w="60"></div></div>
+      </div>
+      <div class="skill-card reveal" data-level="88">
+        <div class="skill-icon">⚡</div>
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-level">Intermediate · 60%</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-w="60"></div></div>
+      </div>
+      <div class="skill-card reveal" data-level="85">
+        <div class="skill-icon">⚛️</div>
+        <div class="skill-name">React.js</div>
+        <div class="skill-level">Intermediate · 40%</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-w="40"></div></div>
+      </div>
+      <div class="skill-card reveal" data-level="90">
+        <div class="skill-icon">💨</div>
+        <div class="skill-name">Tailwind CSS</div>
+        <div class="skill-level">Intermediate · 50%</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-w="50"></div></div>
+      </div>
+      <!-- <div class="skill-card reveal" data-level="82">
+        <div class="skill-icon">🖌️</div>
+        <div class="skill-name">UI/UX Design</div>
+        <div class="skill-level">Intermediate · 50%</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-w="50"></div></div>
+      </div> -->
+      <div class="skill-card reveal" data-level="92">
+        <div class="skill-icon">📱</div>
+        <div class="skill-name">Responsive Design</div>
+        <div class="skill-level">Intermidiate · 60%</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-w="70"></div></div>
+      </div>
+      <div class="skill-card reveal" data-level="88">
+        <div class="skill-icon">🐙</div>
+        <div class="skill-name">Git / GitHub</div>
+        <div class="skill-level">Advanced · 70%</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-w="70"></div></div>
+      </div>
+      <div class="skill-card reveal" data-level="78">
+        <div class="skill-icon">🔗</div>
+        <div class="skill-name">API Integration</div>
+        <div class="skill-level">Intermediate · 60%</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-w="60"></div></div>
+      </div>
+      <div class="skill-card reveal" data-level="75">
+        <div class="skill-icon">🔥</div>
+        <div class="skill-name">Firebase</div>
+        <div class="skill-level">Intermediate · 60%</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-w="60"></div></div>
+      </div>
+      <div class="skill-card reveal" data-level="80">
+        <div class="skill-icon">🔍</div>
+        <div class="skill-name">SEO Optimization</div>
+        <div class="skill-level">Intermediate · 60%</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-w="60"></div></div>
+      </div>
+      <!-- <div class="skill-card reveal" data-level="85">
+        <div class="skill-icon">✏️</div>
+        <div class="skill-name">Figma / Prototyping</div>
+        <div class="skill-level">Intermediate · 50%</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-w="50"></div></div>
+      </div> -->
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROJECTS ═══ -->
+<section id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="section-label">My Work</div>
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-sub">A selection of projects that showcase my range, attention to detail, and commitment to quality digital experiences.</p>
+    </div>
+    <div class="filter-tabs reveal">
+      <button class="filter-tab active" data-filter="all">All</button>
+      <button class="filter-tab" data-filter="business">Business Websites</button>
+      <button class="filter-tab" data-filter="dashboard">small  chops website</button>
+      <button class="filter-tab" data-filter="landing">Landing Pages</button>
+           <button class="filter-tab" data-filter="landing">Digital and Registeration website</button>
+                <button class="filter-tab" data-filter="landing">School portal management system</button>
+      <button class="filter-tab" data-filter="ecommerce">Market place website</button>
+        <button class="filter-tab" data-filter="ecommerce">Portfollio Website</button>
+          <button class="filter-tab" data-filter="ecommerce">Laundry & Drycleaning Website</button>
+            <button class="filter-tab" data-filter="ecommerce">plant & Garden Website</button>
+              <button class="filter-tab" data-filter="ecommerce">Market place website</button>
+    </div>
+    <div class="projects-grid" id="projectsGrid">
+
+      <div class="project-card" data-cat="landing">
+        <div class="project-img">
+               <div class="project-img-bg" style="background:linear-gradient(135deg,#0f172a 0%,#1e1b4b 50%,#312e81 100%)"><img src="{% static 'images/vast.JPG' %}" alt="About me"></div>
+          <!-- <div class="project-img-bg" style="background:linear-gradient(135deg,#0f172a 0%,#1e1b4b 50%,#312e81 100%)">🚀</div> -->
+          <div class="project-overlay">
+            <a href="https://vast-gamma.vercel.app/" class="project-overlay-btn pob-live">🌐 Live Site</a>
+            <a href="#" class="project-overlay-btn pob-code">💻 Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-cat">Marketplace website</div>
+          <h3 class="project-title">Vast web app</h3>
+          <p class="project-desc">A modern multi-section web platform featuring a responsive interface, interactive components, smooth scrolling animations, and optimized user experience across all devices.</p>
+          <div class="project-stack">
+            <span class="stack-tag">html5</span>
+            <span class="stack-tag">css / Javascript</span>
+            <span class="stack-tag">Framer Motion</span>
+          </div>
+        </div>
+      </div>
+
+
+           <div class="project-card" data-cat="ecommerce">
+        <div class="project-img">
+                  <div class="project-img-bg" style="background:linear-gradient(135deg,#0c1a12 0%,#052e16 50%,#14532d 100%)">
+                    <img src="{% static 'images/radiant.JPG' %}" alt=""></div>
+          <!-- <div class="project-img-bg" style="background:linear-gradient(135deg,#0c1a12 0%,#052e16 50%,#14532d 100%)">🛍️</div> -->
+          <div class="project-overlay">
+            <a href="https://primary-school-sigma.vercel.app/" class="project-overlay-btn pob-live">🌐 Live Site</a>
+            <a href="#" class="project-overlay-btn pob-code">💻 Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-cat">Education</div>
+          <h3 class="project-title">Top Choice For Children's Education</h3>
+          <p class="project-desc">
+
+We believe every child is unique. Our curriculum blends academic excellence with creative arts, sports, and life skills — preparing students for a bright future in a rapidly changing world.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML5</span>
+            <span class="stack-tag">CSS3</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">Firebase</span>
+        
+          </div>
+        </div>
+      </div>
+
+      <!--  -->
+
+      
+           <div class="project-card" data-cat="ecommerce">
+        <div class="project-img">
+                  <div class="project-img-bg" style="background:linear-gradient(135deg,#0c1a12 0%,#052e16 50%,#14532d 100%)">
+                   <img src="{% static 'images/carweb.JPG' %}" alt=""></div>
+          <!-- <div class="project-img-bg" style="background:linear-gradient(135deg,#0c1a12 0%,#052e16 50%,#14532d 100%)">🛍️</div> -->
+          <div class="project-overlay">
+            <a href="https://car-auth-gules.vercel.app/" class="project-overlay-btn pob-live">🌐 Live Site</a>
+            <a href="#" class="project-overlay-btn pob-code">💻 Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-cat">Nigeria's #1 Auto Marketplace</div>
+          <h3 class="project-title">Find Your Perfect Car Today</h3>
+          <p class="project-desc">Don't get burned by hidden defects. Our comprehensive guide walks you through essential checks.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML5</span>
+            <span class="stack-tag">CSS3</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">Firebase</span>
+        
+          </div>
+        </div>
+      </div>
+
+      
+      
+      
+
+      <div class="project-card" data-cat="dashboard">
+        <div class="project-img">
+          <div class="project-img-bg" style="background:linear-gradient(135deg,#0c0a1e 0%,#1c1040 50%,#2d1b69 100%)">
+           <img src="{% static 'images/starkids.JPG' %}" alt=""></div>
+          <div class="project-overlay">
+            <a href="https://schoowebsite.vercel.app/" class="project-overlay-btn pob-live">🌐 Live Site</a>
+            <a href="#" class="project-overlay-btn pob-code">💻 Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-cat"> school portal & student Dashboard</div>
+          <h3 class="project-title">Kids Learning Portal</h3>
+          <p class="project-desc">Real-time analytics dashboard with student management features.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML5</span>
+            <span class="stack-tag">CSS3</span>
+            <span class="stack-tag">JAVASCRIPT</span>
+            <span class="stack-tag">Tailwind</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card" data-cat="business">
+        <div class="project-img">
+          <div class="project-img-bg" style="background:linear-gradient(135deg,#1a0a00 0%,#431407 50%,#7c2d12 100%)">
+          <img src="{% static 'images/stavydigitalacademy.JPG' %}" alt=""></div>
+          <div class="project-overlay">
+            <a href="https://stavy-digita-academy.vercel.app/" class="project-overlay-btn pob-live">🌐 Live Site</a>
+            <a href="#" class="project-overlay-btn pob-code">💻 Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-cat">Tech Generation</div>
+          <h3 class="project-title">Stavy Digital Academy</h3>
+          <p class="project-desc">Founded in Calabar, built for Africa. We believe world-class tech education should be accessible to every ambitious Nigerian — not just those who can afford foreign bootcamps.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML5</span>
+            <span class="stack-tag">CSS3</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">SEO</span>
+          </div>
+        </div>
+      </div>
+
+       <div class="project-card" data-cat="landing">
+        <div class="project-img">
+          <div class="project-img-bg" style="background:linear-gradient(135deg,#030712 0%,#0e1f3d 50%,#1e3a5f 100%)">
+           <img src="{% static 'images/stavy3.JPG' %}" alt=""></div>
+          <div class="project-overlay">
+            <a href="https://stavy-tech-website.vercel.app/" class="project-overlay-btn pob-live">🌐 Live Site</a>
+            <a href="#" class="project-overlay-btn pob-code">💻 Code</a>
+          </div>
+        </div> 
+        <div class="project-body">
+          <div class="project-cat">Business Website</div>
+          <h3 class="project-title">Stavy-TECH</h3>
+          <p class="project-desc">A responsive Stavy-Tech business website featuring engaging scroll animations, service highlights, testimonial sections, and conversion-focused call-to-action elements designed to attract and convert clients effectively.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML5</span>
+            <span class="stack-tag">CSS3</span>
+            <span class="stack-tag">Tailwind</span>
+             <span class="stack-tag">Vercel / Github</span>
+
+          </div>
+        </div>
+      </div>
+      <!--  -->
+
+      
+      <div class="project-card" data-cat="ecommerce">
+        <div class="project-img">
+                  <div class="project-img-bg" style="background:linear-gradient(135deg,#0c1a12 0%,#052e16 50%,#14532d 100%)">
+                <img src="{% static 'images/plant.JPG' %}" alt=""></div>
+          <!-- <div class="project-img-bg" style="background:linear-gradient(135deg,#0c1a12 0%,#052e16 50%,#14532d 100%)">🛍️</div> -->
+          <div class="project-overlay">
+            <a href="https://plants-blue.vercel.app/" class="project-overlay-btn pob-live">🌐 Live Site</a>
+            <a href="#" class="project-overlay-btn pob-code">💻 Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-cat">E-commerce</div>
+          <h3 class="project-title">Stavy Plant Store</h3>
+          <p class="project-desc">Modern plant garden e-commerce platform featuring a rich plant catalog, smart filtering by plant type and care level, secure Firebase authentication, and a seamless mobile-friendly checkout flow for ordering plants and gardening essentials.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML5</span>
+            <span class="stack-tag">CSS3</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">Firebase</span>
+        
+          </div>
+        </div>
+      </div>
+
+      <!--  -->
+
+      <div class="project-card" data-cat="ecommerce">
+        <div class="project-img">
+          <div class="project-img-bg" style="background:linear-gradient(135deg,#0a0a0a 0%,#1c1c2e 50%,#16213e 100%)">
+           <img src="{% static 'images/naniztreate.JPG' %}" alt=""></div>
+          <div class="project-overlay">
+            <a href="https://naniz-treate.vercel.app/" class="project-overlay-btn pob-live">🌐 Live Site</a>
+            <a href="#" class="project-overlay-btn pob-code">💻 Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-cat">E-commerce</div>
+          <h3 class="project-title">NanizTreate Small chops website</h3>
+          <p class="project-desc">Full-featured small chops delivery website with location search, cart, real-time order, and Firebase backend integration.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML5</span>
+            <span class="stack-tag">CSS3</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">Emailjs</span>
+            <span class="stack-tag">google map API</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ EXPERIENCE ═══ -->
+<section id="experience">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="section-label">Experience</div>
+      <h2 class="section-title">My Professional Journey</h2>
+      <p class="section-sub">A timeline of the roles, projects, and experiences that shaped me into the developer I am today.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div>
+              <div class="timeline-role">Web dev Journey</div>
+               <div class="timeline-role">Frontend Developer</div>
+                 <div class="timeline-company">📚 APTECH Calabar </div>
+          
+            </div>
+            <span class="timeline-date">2025</span>
+          </div>
+            <p class="timeline-desc">Completed intensive frontend development curriculum, built 5+ personal projects, Earned certifications in responsive web design and JavaScript.</p>
+      <div class="timeline-tags">
+            <span class="timeline-tag">HTML</span>
+            <span class="timeline-tag">CSS</span>
+            <span class="timeline-tag">JavaScript</span>
+            <span class="timeline-tag">UI/UX Design</span>
+            <span class="timeline-tag">Responsive web design</span>
+          </div>
+          
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div>
+            <div class="timeline-role">Business Registration & Digital Services</div>
+<div class="timeline-company">🏢 CAC Registration Services (Enterprenuers)</div>
+
+          </div>
+          <span class="timeline-date">2024 — Present</span>
+          </div>
+               <p class="timeline-desc">
+I provide business support services including CAC business name registration assistance, documentation guidance, and digital onboarding for small businesses. I help entrepreneurs formalize their businesses and build their online presence.
+</p>
+
+        <div class="timeline-tags">
+<span class="timeline-tag">Business Registration</span>
+<span class="timeline-tag">Documentation</span>
+<span class="timeline-tag">Client Support</span>
+<span class="timeline-tag">Digital Services</span>
+</div>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div>
+              <div class="timeline-role">Web Application Projects</div>
+<div class="timeline-company">🧑‍💻 Personal & Client Projects</div>
+            </div>
+<span class="timeline-date">2025 — Present</span>
+          </div>
+        <p class="timeline-desc">
+Built and deployed full-stack style web applications including admin dashboards, authentication systems, service provider platforms, and user registration systems. Focused on functionality, security, and responsive design.
+</p>
+         <div class="timeline-tags">
+<span class="timeline-tag">Dashboard UI</span>
+<span class="timeline-tag">Authentication</span>
+<span class="timeline-tag">Responsive Design</span>
+<span class="timeline-tag">Git</span>
+</div>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div>
+              <div class="timeline-role">Remote Web Developer</div>
+                 <div class="timeline-company">🌍 Freelance / Remote — Client</div>
+           
+          </div>
+           <span class="timeline-date">2026</span>
+           </div>
+           <p class="timeline-desc">
+I design and develop responsive websites and web applications for clients, including dashboards, business websites, and service platforms. I specialize in creating functional user interfaces with clean design and smooth user experience. I have built multiple personal and client projects including admin dashboards, registration systems, and service-based platforms.
+</p>
+          <div class="timeline-tags">
+            <span class="timeline-tag">HTML5</span>
+            <span class="timeline-tag">CSS3</span>
+            <span class="timeline-tag">JAVASCRIPT</span>
+            <span class="timeline-tag">Firebase</span>
+            <span class="timeline-tag">SEO Optimization</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="section-label">Testimonials</div>
+      <h2 class="section-title">What Clients Say</h2>
+      <p class="section-sub">Real feedback from real clients who trusted me with their digital vision.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+ <p class="testimonial-text">
+"StavyTech made my CAC registration and website development process incredibly smooth and stress-free. They handled everything professionally, kept me updated at every stage, and delivered faster than I expected. From business registration to building a clean, functional website, I didn’t have to worry about any technical or paperwork issues. Highly recommended for anyone looking to grow their business with ease!"
+</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">WF</div>
+          <div>
+            <div class="author-name">Williams Favour</div>
+            <div class="author-title">CEO, Stavy-Tech</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+<p class="testimonial-text">
+"Working with StavyTech was an absolute pleasure. They made my CAC registration process simple and stress-free, explaining everything clearly and handling all the requirements professionally. The entire process was fast, smooth, and well-organized. I highly recommend them for anyone looking to register their business without hassle."
+</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#0ea5e9,#06b6d4)">LW</div>
+          <div>
+            <div class="author-name">Lawrencia Williams</div>
+            <div class="author-title">CEO, Lawwils-Enterprise</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+      <p class="testimonial-text"><p class="testimonial-text">
+Exceptional work! StavyTech successfully built a professional website for our small chops business, and the results were outstanding. The design is clean, modern, and user-friendly, making it easy for our customers to place orders and explore our services. The website has significantly improved our online presence and customer engagement. Highly recommended for quality web development!
+</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#10b981,#059669)">NA</div>
+          <div>
+            <div class="author-name">Nancy Ayuk</div>
+            <div class="author-title">CEO, NaniZTreate</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+   <p class="testimonial-text">
+"StavyTech is exactly the kind of support every business owner needs. They handled my company registration professionally, communicated clearly throughout the process, and delivered everything faster than expected. The entire process was smooth and stress-free. They are now my go-to for all business registration services."
+</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#f59e0b,#d97706)">OJ</div>
+          <div>
+            <div class="author-name">Okonma Jim</div>
+            <div class="author-title">Founder, Digital Okonma Technologies</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">
+"Five stars isn’t enough! StavyTech handled our business registration from start to finish with incredible professionalism. Everything was completed in record time, with clear communication and zero stress. The entire process was smooth, efficient, and perfectly executed. Highly recommended for anyone looking to register their business with confidence!"
+</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#ec4899,#be185d)">PS</div>
+          <div>
+            <div class="author-name">Princess Sunday</div>
+            <div class="author-title">CEO, CrochetByKippy</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+    <p class="testimonial-text">
+"StavyTech provides world-class service. They handled our business registration with exceptional professionalism, accuracy, and efficiency. Every step was clearly explained, and the entire process was smooth and stress-free. Working with them was one of the best decisions we made for our business. We will definitely work with them again."
+</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#8b5cf6,#6d28d9)">TY</div>
+          <div>
+            <div class="author-name">Tabitha Yelmi</div>
+            <div class="author-title">CEO, Tibbys Perfume Hub</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+<p class="testimonial-text">
+StavyTech delivered outstanding service for our business registration. The entire process was handled with great professionalism, accuracy, and speed. They guided us step by step, making everything clear and stress-free. We are very satisfied with the result and would gladly recommend them to anyone starting a new business.
+</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#8b5cf6,#6d28d9)">OM</div>
+          <div>
+            <div class="author-name">Otubunchi Macjohnson</div>
+            <div class="author-title">CEO, Zero-two Studios</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+<p class="testimonial-text">
+StavyTech made our business registration process incredibly smooth and efficient. Their team was professional, responsive, and very knowledgeable, guiding us through every requirement without stress. Everything was completed quickly and correctly, and we are extremely satisfied with their service. Highly recommended for anyone starting a new business.
+</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#8b5cf6,#6d28d9)">JC</div>
+          <div>
+            <div class="author-name">Joel Clifford</div>
+            <div class="author-title">CEO, Jokuru Enterprise</div>
+          </div>
+        </div>
+      </div>
+    <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+<p class="testimonial-text">
+"StavyTech made our business registration process simple, fast, and completely stress-free. Their team was highly professional, well-organized, and always available to guide us through each step. Everything was handled accurately and delivered on time. We are very pleased with their service and highly recommend them to any entrepreneur starting a new business."
+</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#8b5cf6,#6d28d9)">OS</div>
+          <div>
+            <div class="author-name">Odigiri Stephen</div>
+            <div class="author-title">CEO, Youngest Stevoo Ventures</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVICES ═══ -->
+<section id="services">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="section-label">Services</div>
+      <h2 class="section-title">What I Can Build  &amp; Do For You</h2>
+      <p class="section-sub">Comprehensive frontend solutions tailored to your specific needs — from concept to deployment.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">⚛️</div>
+        <h3 class="service-title">Frontend Development</h3>
+        <p class="service-desc">Scalable, performant React applications built with clean code and modern architecture.</p>
+        <ul class="service-list">
+          <li>HTML5</li>
+          <li>CSS3 / TAILWIND CSS</li>
+          <li>JAVASCRIPT</li>
+          <li>GITHUB</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🎨</div>
+        <h3 class="service-title">UI/UX Design</h3>
+        <p class="service-desc">Beautiful, user-centered interfaces that convert visitors into customers.</p>
+        <ul class="service-list">
+          <li>Wireframing & prototyping</li>
+          <li>Figma design systems</li>
+       
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🏢</div>
+        <h3 class="service-title">Business Websites</h3>
+        <p class="service-desc">Professional, fast-loading websites that establish trust and drive business growth.</p>
+        <ul class="service-list">
+          <li>Corporate & agency sites</li>
+          <li>Portfolio websites</li>
+          <li>SEO-optimized structure</li>
+          <li>CMS integration</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🚀</div>
+        <h3 class="service-title">Landing Pages</h3>
+        <p class="service-desc">High-converting landing pages engineered for your marketing campaigns and product launches.</p>
+        <ul class="service-list">
+          <li>Conversion-optimized layout</li>
+          <li>A/B testable components</li>
+          <li>Fast page load (&lt;2s)</li>
+          <li>Analytics-ready setup</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🛍️</div>
+        <h3 class="service-title">E-commerce Frontend</h3>
+        <p class="service-desc">Seamless shopping experiences that turn browsers into buyers with elegant product displays.</p>
+        <ul class="service-list">
+          <li>Product listing & filtering</li>
+          <li>Cart & checkout UI</li>
+          <li>Payment gateway UI</li>
+          <li>Mobile-first design</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🔄</div>
+        <h3 class="service-title">Website Redesign</h3>
+        <p class="service-desc">Transform your outdated website into a modern, performant digital experience.</p>
+        <ul class="service-list">
+          <li>Visual refresh & rebrand</li>
+          <li>Performance optimization</li>
+          <li>Mobile responsiveness</li>
+          <li>Accessibility improvements</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+  <div class="service-icon">🏢</div>
+  <h3 class="service-title">CAC Business Registration</h3>
+  <p class="service-desc">Register your business legally with the Corporate Affairs Commission (CAC) and get your official business identity in Nigeria.</p>
+  <ul class="service-list">
+    <li>Business name registration</li>
+    <li>Company incorporation guidance</li>
+    <li>BN / LLC documentation support</li>
+    <li>Fast processing & client assistance</li>
+  </ul>
+</div>
+
+<div class="service-card reveal">
+  <div class="service-icon">📑</div>
+  <h3 class="service-title">CAC Pre-Incorporation & Annual Returns</h3>
+  <p class="service-desc">
+    Complete support for CAC registration processes including pre-incorporation and filing of annual returns for business names, companies, and NGOs in Nigeria.
+  </p>
+  <ul class="service-list">
+    <li>Business Name, Company & NGO registration (pre-incorporation)</li>
+    <li>Filing of CAC annual returns (BN, Ltd, NGO)</li>
+    <li>Documentation & compliance guidance</li>
+    <li>Fast processing & client support</li>
+  </ul>
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY HIRE ME ═══ -->
+<section id="why">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="section-label">Why Choose Me</div>
+      <h2 class="section-title">The Williams Difference</h2>
+      <p class="section-sub">More than just code — I bring reliability, creativity, and a genuine commitment to your project's success.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <span class="why-icon">⚡</span>
+        <h3 class="why-title">Fast Communication</h3>
+        <p class="why-desc">Responses within 2 hours during working hours. You'll always know where your project stands.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-icon">✅</span>
+        <h3 class="why-title">Professional Delivery</h3>
+        <p class="why-desc">Deadlines are sacred. I deliver on time, every time, without compromising quality.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-icon">💎</span>
+        <h3 class="why-title">Clean Code</h3>
+        <p class="why-desc">Maintainable, well-documented code that your team can build on long after launch.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-icon">📱</span>
+        <h3 class="why-title">Mobile-First Always</h3>
+        <p class="why-desc">Every pixel is designed and tested for mobile — where most of your users are.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-icon">🔬</span>
+        <h3 class="why-title">Attention to Detail</h3>
+        <p class="why-desc">I notice the micro-interactions, the spacing, the shadows — the details that make great design.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-icon">🌍</span>
+        <h3 class="why-title">Remote Excellence</h3>
+        <p class="why-desc">Fully set up for async collaboration. Timezone-flexible and experienced with remote teams.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-icon">🧠</span>
+        <h3 class="why-title">Problem-Solver</h3>
+        <p class="why-desc">I think beyond the task — identifying challenges early and bringing creative solutions to the table.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-icon">🤝</span>
+        <h3 class="why-title">Collaborative Spirit</h3>
+        <p class="why-desc">I work with you, not just for you. Your vision is the north star of every decision I make.</p>
+      </div>
+    </div>
+
+    <div class="why-cta reveal">
+      <h3>Ready to build something <span style="background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent">extraordinary?</span></h3>
+      <p>Whether you need a landing page, full web app, or complete brand redesign — let's talk and turn your vision into a world-class digital experience.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+        <a href="#contact" class="btn-primary">Hire Me ✨</a>
+        <a href="#projects" class="btn-outline">See My Work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="reveal-left  cont">
+        <div class="section-label">Contact</div>
+        <h2 class="section-title">Let's Build<br><span style="background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent">Together</span></h2>
+        <p style="color:var(--text2);line-height:1.8;margin-bottom:2rem;">Have a project in mind? I'd love to hear about it. Send me a message and let's create something remarkable.</p>
+        <div class="contact-links">
+          <a href="mailto:hello@ariasoleil.dev" class="contact-link-item">
+            <div class="cli-icon">✉️</div>
+            <div>
+              <div class="cli-label">Email</div>
+              <div class="cli-value">stavytech@gmail.com</div>
+            </div>
+          </a>
+          <a href="https://wa.me/2348147599784" class="contact-link-item">
+            <div class="cli-icon">💬</div>
+            <div>
+              <div class="cli-label">WhatsApp</div>
+              <div class="cli-value">+234 814 759 784</div>
+            </div>
+          </a>
+          <a href="#" class="contact-link-item">
+            <div class="cli-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.86-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46C23.2 24 24 23.23 24 22.28V1.72C24 .77 23.2 0 22.23 0z"/></svg>
+            </div>
+            <div>
+              <div class="cli-label">LinkedIn</div>
+              <div class="cli-value">https://www.linkedin.com/in/orji-patience-williams-1a086728a/</div>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/orji-patience-williams-1a086728a/" class="contact-link-item">
+            <div class="cli-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.4.6.1.82-.26.82-.58v-2.02c-3.34.72-4.04-1.61-4.04-1.61-.54-1.38-1.32-1.75-1.32-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.48 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.05.14 3 .4 2.28-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </div>
+            <div>
+              <div class="cli-label">GitHub</div>
+              <div class="cli-value">https://github.com/stavyTech</div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="  cont">
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--r2);backdrop-filter:blur(12px);">
+          <h3 style="font-family:var(--font-head);font-size:1.3rem;font-weight:700;margin-bottom:8px;">Send a Message</h3>
+          <p style="font-size:0.85rem;color:var(--text2);margin-bottom:28px;">I'll respond within 24 hours. Promise. ✨</p>
+
+       <form class="contact-form" id="contactForm">
+  <div class="form-row">
+    <div class="form-group">
+      <label class="form-label">Your Name *</label>
+      <input type="text" class="form-input" placeholder="Jane Doe" required name="name"/>
+    </div>
+    <div class="form-group">
+      <label class="form-label">Email Address *</label>
+      <input type="email" class="form-input" placeholder="jane@company.com" required name="email"/>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label class="form-label">Service Needed</label>
+    <select class="form-select" name="projectType">
+      <option value="">Select Optional...</option>
+      <option>Website Development</option>
+      <option>Landing Page</option>
+      <option>Business Website</option>
+      <option>E-commerce</option>
+      <option>Dashboard / Web App</option>
+      <option>Website Redesign</option>
+      <option>UI/UX Design</option>
+      <option value="">Select Business Registration type...</option>
+      <option>Business Registration</option>
+      <option>Company Registration</option>
+      <option>NGO Registration</option>
+      <option>Annual Returns</option>
+      <option>Change of Business / Company Name or Ownership</option>
+      <option>NIN Processing</option>
+      <option>International passport processing</option>
+      <option>Other</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label class="form-label">Project Budget for website development</label>
+    <select class="form-select" name="projectBudget">
+      <option value="">Select Optional...</option>
+      <option>$500 – $1,000</option>
+      <option>$1,000 – $3,000</option>
+      <option>$3,000 – $5,000</option>
+      <option>$5,000 – $10,000</option>
+      <option>$10,000+</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label class="form-label">Reason for Contacting *</label>
+    <textarea class="form-textarea" placeholder="Describe your project, goals, timeline, and any specific requirements..." required name="projectDetails"></textarea>
+  </div>
+
+  <button type="submit" class="form-submit">
+    <span id="submitText">Send Message 🚀</span>
+  </button>
+</form>
+
+           
+            <p class="form-note">🔒 Your information is safe. No spam, ever.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+
+document.getElementById('contactForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  
+  const submitText = document.getElementById('submitText');
+  submitText.textContent = 'Sending...';
+
+  // Replace 'YOUR_PUBLIC_KEY' with your actual EmailJS public key string
+  emailjs.sendForm('service_2uvk2xl', 'template_2060kkp', '#contactForm')
+    .then((response) => {
+      console.log('SUCCESS!', response.status, response.text);
+      window.alert('Message sent successfully! I will get back to you within 24 hours. Thank you for reaching out!');
+      
+      // Reset the form and the button text
+      document.getElementById('contactForm').reset();
+      submitText.textContent = 'Send Message 🚀';
+    }, (error) => {
+      console.log('FAILED...', error);
+      window.alert('Oops! Something went wrong while sending your message. Please try again later or contact me directly at hello@ariasoleil.dev. Thank you for your understanding!');
+      
+      // Reset button text so they can try again
+      submitText.textContent = 'Send Message 🚀';
+    });
+});
+
+
+ </script>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="nav-logo">ORJI<span style="color:var(--accent2)">.</span>PATIENCE</span>
+      <p>Building modern digital experiences for brands, startups, and businesses worldwide. Available for remote opportunities globally.</p>
+      <div class="footer-socials">
+       <a href="https://github.com/stavyTech"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="social-link"
+   title="GitHub">
+
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="pointer-events:none;">
+        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.4.6.1.82-.26.82-.58v-2.02c-3.34.72-4.04-1.61-4.04-1.61-.54-1.38-1.32-1.75-1.32-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.48 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.05.14 3 .4 2.28-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
+    </svg>
+
+</a>
+        <a href="https://www.linkedin.com/in/orji-patience-williams-1a086728a/" class="social-link" title="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.86-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46C23.2 24 24 23.23 24 22.28V1.72C24 .77 23.2 0 22.23 0z"/></svg>
+        </a>
+
+         <a href="https://wa.me/2348147599784" class="social-link" title="Whatsapp">
+         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .13 5.36.13 11.93c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.93 11.93 0 0 0 5.77 1.47h.01c6.57 0 11.93-5.36 11.93-11.93 0-3.19-1.24-6.19-3.48-8.41zM12.07 21.8a9.88 9.88 0 0 1-5.03-1.37l-.36-.21-3.73.98.99-3.64-.23-.37a9.86 9.86 0 1 1 8.36 4.61zm5.42-7.39c-.3-.15-1.77-.87-2.05-.97-.27-.1-.47-.15-.67.15s-.77.97-.94 1.17c-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.08 4.48.71.31 1.27.49 1.71.63.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.69.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+</svg>
+        </a>
+        <!-- <a href="mailto:hello@ariasoleil.dev" class="social-link" title="Email">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a> -->
+
+         <a href="#" class="social-link" title="Twitter / X">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/willi_fav/" class="social-link" title="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M7.75 2C4.57 2 2 4.57 2 7.75v8.5C2 19.43 4.57 22 7.75 22h8.5C19.43 22 22 19.43 22 16.25v-8.5C22 4.57 19.43 2 16.25 2h-8.5zm0 2h8.5A3.75 3.75 0 0 1 20 7.75v8.5A3.75 3.75 0 0 1 16.25 20h-8.5A3.75 3.75 0 0 1 4 16.25v-8.5A3.75 3.75 0 0 1 7.75 4zM17 5.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/>
+    </svg>
+        </a>
+
+           <a href="https://web.facebook.com/patience.williams.562329" class="social-link" title="facebook / F">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.7V4.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.4V11H8v3h2.6v8h2.9z"/>
+</svg>
+        </a>
+
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Frontend Development</a></li>
+        <li><a href="#services">Bussiness / Company Registeration</a></li>
+        <li><a href="#services">Landing Pages</a></li>
+        <li><a href="#services">Business Websites</a></li>
+        <li><a href="#services">E-commerce</a></li>
+        <li><a href="#services">Website Redesign</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="stavytech@gmail.com">stavytech@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/orji-patience-williams-1a086728a/" target="_blank" >LinkedIn Profile</a></li>
+        <li><a href="https://github.com/stavyTech" target="_blank">GitHub</a></li>
+        <li><a href="https://twitter.com/stavytech/" target="_blank">Twitter / X</a></li>
+        <li><a href="https://www.upwork.com/freelancers/orjipatiencewilliams" target="_blank">Upwork Profile</a></li>
+        <li><a href="img/ORJI PATIENCE WILLIAMS customer support .pdf" target="_blank" download>Download CV</a></li>
+          
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom" style="max-width:1200px;margin:0 auto">
+    <span>© 2026 <span>Orji Patience.W</span>. All rights reserved.</span>
+    <span>Crafted with <span>♥</span> and strong coffee ☕</span>
+  </div>
+</footer>
+
+<!-- ════════════════ JAVASCRIPT ════════════════ -->
+<script>
+// ─── LOADER — never gets stuck on content:// or slow connections ───
+function hideLoader() {
+  var l = document.getElementById('loader');
+  if (l) l.classList.add('hide');
+}
+document.addEventListener('DOMContentLoaded', function() { setTimeout(hideLoader, 1800); });
+setTimeout(hideLoader, 2500); // absolute fallback
+
+// ─── NAV SCROLL ───
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 20);
+});
+
+// ─── MOBILE MENU ───
+document.getElementById('hamburger').addEventListener('click', () => {
+  document.getElementById('mobileMenu').classList.add('open');
+});
+document.getElementById('mobileClose').addEventListener('click', () => {
+  document.getElementById('mobileMenu').classList.remove('open');
+});
+function closeMobile() {
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+
+// ─── THEME TOGGLE ───
+const themeBtn = document.getElementById('themeToggle');
+let theme = 'dark';
+themeBtn.addEventListener('click', () => {
+  theme = theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', theme);
+  themeBtn.textContent = theme === 'dark' ? '🌙' : '☀️';
+});
+
+// ─── TYPING EFFECT ───
+const phrases = ['modern digital', 'premium web', 'seamless user', 'remarkable digital', 'high-converting'];
+let phraseIdx = 0, charIdx = 0, deleting = false;
+const typingEl = document.getElementById('typingText');
+function typeEffect() {
+  const cur = phrases[phraseIdx];
+  if (!deleting) {
+    typingEl.textContent = cur.slice(0, ++charIdx);
+    if (charIdx === cur.length) { deleting = true; setTimeout(typeEffect, 2200); return; }
+  } else {
+    typingEl.textContent = cur.slice(0, --charIdx);
+    if (charIdx === 0) {
+      deleting = false;
+      phraseIdx = (phraseIdx + 1) % phrases.length;
+    }
+  }
+  setTimeout(typeEffect, deleting ? 55 : 90);
+}
+setTimeout(typeEffect, 2500);
+
+// ─── SCROLL REVEAL ───
+const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+const revealObs = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      const el = e.target;
+      const siblings = [...el.parentElement.children].filter(c => c.classList.contains('reveal') || c.classList.contains('reveal-left') || c.classList.contains('reveal-right'));
+      const delay = siblings.indexOf(el) * 80;
+      setTimeout(() => el.classList.add('visible'), delay);
+      revealObs.unobserve(el);
+    }
+  });
+}, { threshold: 0.12 });
+reveals.forEach(el => revealObs.observe(el));
+
+// ─── SKILL BARS ───
+const skillObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('.skill-bar').forEach(bar => {
+        const w = bar.getAttribute('data-w');
+        setTimeout(() => { bar.style.width = w + '%'; }, 200);
+      });
+      skillObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.3 });
+document.querySelector('#skills .skills-grid') && skillObs.observe(document.querySelector('#skills .skills-grid'));
+
+// ─── COUNTERS ───
+function animateCounter(el, target, duration = 1800) {
+  let start = 0, startTime = null;
+  function step(ts) {
+    if (!startTime) startTime = ts;
+    const progress = Math.min((ts - startTime) / duration, 1);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    el.textContent = Math.floor(eased * target) + (progress < 1 ? '' : '+');
+    if (progress < 1) requestAnimationFrame(step);
+    else el.textContent = target + '+';
+  }
+  requestAnimationFrame(step);
+}
+const counterObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('.counter-num').forEach(el => {
+        animateCounter(el, parseInt(el.getAttribute('data-target')));
+      });
+      counterObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.5 });
+const countersWrap = document.querySelector('.counters-wrap');
+if (countersWrap) counterObs.observe(countersWrap);
+
+// ─── PROJECT FILTER ───
+document.querySelectorAll('.filter-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    const filter = tab.getAttribute('data-filter');
+    document.querySelectorAll('#projectsGrid .project-card').forEach(card => {
+      const cat = card.getAttribute('data-cat');
+      const show = filter === 'all' || cat === filter;
+      card.style.display = show ? '' : 'none';
+      card.style.opacity = show ? '1' : '0';
+    });
+  });
+});
+
+// ─── FORM SUBMIT ───
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target;
+  const txt = document.getElementById('submitText');
+  btn.disabled = true;
+  txt.textContent = 'Sending... ⏳';
+  setTimeout(() => {
+    txt.textContent = 'Message Sent! 🎉';
+    btn.style.background = 'linear-gradient(135deg, #10b981, #059669)';
+    setTimeout(() => {
+      txt.textContent = 'Send Message 🚀';
+      btn.disabled = false;
+      btn.style.background = '';
+    }, 3000);
+  }, 1500);
+}
+
+// ─── SMOOTH ACTIVE NAV ───
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+const activeObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navLinks.forEach(a => {
+        a.style.color = a.getAttribute('href') === '#' + e.target.id ? 'var(--text)' : '';
+      });
+    }
+  });
+}, { threshold: 0.4 });
+sections.forEach(s => activeObs.observe(s));
+</script>
+</body>
+</html>

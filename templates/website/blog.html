@@ -1,0 +1,1537 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Blog | Orji Patience Williams - Web Development, Technology & Digital Skills</title>
+  <meta name="description" content="Articles on web development, programming, technology, AI tools, digital skills, and professional growth by Orji Patience Williams."/>
+  <meta name="keywords" content="web development, Django, Python, JavaScript, frontend development, AI tools, technology, digital skills"/>
+  <meta name="author" content="Orji Patience Williams"/>
+  <meta property="og:title" content="Blog | Orji Patience Williams"/>
+  <meta property="og:description" content="Practical articles on web development, programming, AI tools, and digital skills."/>
+  <meta property="og:type" content="website"/>
+  <meta name="robots" content="index, follow"/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" media="all"/>
+
+  <style>
+    :root{
+      --bg:#07080f;
+      --bg2:#0d0f1c;
+      --bg3:#12152a;
+      --surface:rgba(18,21,42,0.7);
+      --surface2:rgba(255,255,255,0.04);
+      --border:rgba(255,255,255,0.08);
+      --border2:rgba(255,255,255,0.14);
+      --text:#e8eaf0;
+      --text2:#9095b0;
+      --text3:#5a5f7a;
+      --accent:#7c6af7;
+      --accent2:#5eaeff;
+      --accent3:#b06af7;
+      --glow:rgba(124,106,247,0.35);
+      --font-head:'Sora','Segoe UI',system-ui,sans-serif;
+      --font-body:'DM Sans','Segoe UI',system-ui,sans-serif;
+      --font-mono:'DM Mono','Courier New',monospace;
+      --r:16px;
+      --r2:24px;
+    }
+
+    [data-theme="light"]{
+      --bg:#f4f5fc;
+      --bg2:#ffffff;
+      --bg3:#eceef8;
+      --surface:rgba(255,255,255,0.85);
+      --surface2:rgba(0,0,0,0.03);
+      --border:rgba(0,0,0,0.08);
+      --border2:rgba(0,0,0,0.14);
+      --text:#0e1020;
+      --text2:#555975;
+      --text3:#9095b0;
+      --glow:rgba(124,106,247,0.18);
+    }
+
+    *,*::before,*::after{
+      box-sizing:border-box;
+      margin:0;
+      padding:0;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:var(--font-body);
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.65;
+      overflow-x:hidden;
+      transition:background .4s,color .4s;
+    }
+
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
+
+    ul{
+      list-style:none;
+    }
+
+    button{
+      cursor:pointer;
+      border:none;
+      background:none;
+      font-family:inherit;
+    }
+
+    ::-webkit-scrollbar{width:5px;}
+    ::-webkit-scrollbar-track{background:var(--bg);}
+    ::-webkit-scrollbar-thumb{background:var(--accent);border-radius:99px;}
+
+    #loader{
+      position:fixed;
+      inset:0;
+      z-index:9999;
+      background:var(--bg);
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      gap:20px;
+      transition:opacity .6s,visibility .6s;
+      animation:lG 0s 3s forwards;
+    }
+
+    @keyframes lG{
+      to{
+        opacity:0;
+        visibility:hidden;
+        pointer-events:none;
+      }
+    }
+
+    #loader.hide{
+      opacity:0;
+      visibility:hidden;
+      pointer-events:none;
+    }
+
+    .ll{
+      font-family:var(--font-head);
+      font-size:2rem;
+      font-weight:800;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .lb{
+      width:180px;
+      height:2px;
+      background:var(--border);
+      border-radius:99px;
+      overflow:hidden;
+    }
+
+    .lf{
+      height:100%;
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      animation:lF 2s ease-out forwards;
+    }
+
+    @keyframes lF{
+      from{width:0}
+      to{width:100%}
+    }
+
+    nav{
+      position:fixed;
+      top:0;
+      left:0;
+      right:0;
+      z-index:100;
+      padding:0 5vw;
+      height:68px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      transition:all .4s;
+    }
+
+    nav.scrolled{
+      background:rgba(7,8,15,.88);
+      backdrop-filter:blur(22px);
+      border-bottom:1px solid var(--border);
+    }
+
+    [data-theme="light"] nav.scrolled{
+      background:rgba(244,245,252,.88);
+    }
+
+    .nav-logo{
+      font-family:var(--font-head);
+      font-size:1.25rem;
+      font-weight:800;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:2rem;
+      align-items:center;
+    }
+
+    .nav-links a{
+      font-size:.875rem;
+      font-weight:500;
+      color:var(--text2);
+      transition:color .2s;
+      position:relative;
+    }
+
+    .nav-links a::after{
+      content:'';
+      position:absolute;
+      left:0;
+      bottom:-4px;
+      width:0;
+      height:1.5px;
+      background:var(--accent);
+      transition:width .3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active{
+      color:var(--text);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after{
+      width:100%;
+    }
+
+    .nav-right{
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+
+    .theme-btn{
+      width:38px;
+      height:38px;
+      border-radius:50%;
+      background:var(--surface2);
+      border:1px solid var(--border);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:1rem;
+      transition:all .2s;
+    }
+
+    .theme-btn:hover{
+      border-color:var(--accent);
+    }
+
+    .nav-cta{
+      padding:8px 20px;
+      border-radius:99px;
+      background:linear-gradient(135deg,var(--accent),var(--accent3));
+      color:#fff !important;
+      font-size:.875rem;
+      font-weight:600;
+      transition:all .25s;
+      box-shadow:0 0 20px var(--glow);
+    }
+
+    .nav-cta:hover{
+      transform:translateY(-1px);
+    }
+
+    .hamburger{
+      display:none;
+      flex-direction:column;
+      gap:5px;
+      width:28px;
+      padding:4px;
+    }
+
+    .hamburger span{
+      display:block;
+      height:2px;
+      width:100%;
+      background:var(--text);
+      border-radius:2px;
+    }
+
+    .mobile-menu{
+      display:none;
+      position:fixed;
+      inset:0;
+      z-index:99;
+      background:rgba(7,8,15,.97);
+      backdrop-filter:blur(20px);
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      gap:2rem;
+    }
+
+    .mobile-menu.open{
+      display:flex;
+    }
+
+    .mobile-menu a{
+      font-family:var(--font-head);
+      font-size:1.75rem;
+      font-weight:700;
+      color:var(--text2);
+      transition:color .2s;
+    }
+
+    .mobile-menu a:hover{
+      color:var(--text);
+    }
+
+    .mob-close{
+      position:absolute;
+      top:24px;
+      right:5vw;
+      font-size:1.5rem;
+      color:var(--text2);
+    }
+
+    .avail-bar{
+      background:linear-gradient(90deg,rgba(74,222,128,.06),rgba(124,106,247,.06));
+      border-bottom:1px solid rgba(74,222,128,.15);
+      padding:9px 5vw;
+      text-align:center;
+      font-size:.82rem;
+      color:var(--text2);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      margin-top:68px;
+    }
+
+    .avail-dot{
+      width:7px;
+      height:7px;
+      border-radius:50%;
+      background:#4ade80;
+      animation:pulse 2s infinite;
+      flex-shrink:0;
+    }
+
+    @keyframes pulse{
+      0%,100%{opacity:1}
+      50%{opacity:.4}
+    }
+
+    .page-hero{
+      padding:80px 5vw 70px;
+      position:relative;
+      overflow:hidden;
+      background:var(--bg);
+    }
+
+    .hero-bg{
+      position:absolute;
+      inset:0;
+      background:
+        radial-gradient(ellipse 70% 60% at 20% 50%,rgba(124,106,247,.1) 0%,transparent 70%),
+        radial-gradient(ellipse 50% 40% at 85% 20%,rgba(94,174,255,.07) 0%,transparent 65%);
+    }
+
+    .hero-grid{
+      position:absolute;
+      inset:0;
+      background-image:
+        linear-gradient(var(--border) 1px,transparent 1px),
+        linear-gradient(90deg,var(--border) 1px,transparent 1px);
+      background-size:60px 60px;
+      mask-image:radial-gradient(ellipse 80% 80% at center,black 30%,transparent 100%);
+      opacity:.3;
+    }
+
+    .container{
+      max-width:1200px;
+      margin:0 auto;
+      position:relative;
+    }
+
+    .breadcrumb{
+      display:flex;
+      align-items:center;
+      gap:8px;
+      font-size:.78rem;
+      color:var(--text3);
+      margin-bottom:1.5rem;
+      font-family:var(--font-mono);
+    }
+
+    .breadcrumb a{
+      color:var(--accent);
+    }
+
+    .page-title{
+      font-family:var(--font-head);
+      font-size:clamp(2.2rem,5vw,3.4rem);
+      font-weight:800;
+      letter-spacing:-1.5px;
+      line-height:1.1;
+      margin-bottom:1.2rem;
+    }
+
+    .grad{
+      background:linear-gradient(135deg,var(--accent) 20%,var(--accent2) 60%,var(--accent3) 100%);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .page-sub{
+      font-size:1.05rem;
+      color:var(--text2);
+      max-width:580px;
+      line-height:1.75;
+    }
+
+    .sec{
+      padding:80px 5vw;
+    }
+
+    .sec-alt{
+      background:var(--bg2);
+    }
+
+    .sec-label{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      font-family:var(--font-mono);
+      font-size:.78rem;
+      color:var(--accent);
+      font-weight:500;
+      letter-spacing:2px;
+      text-transform:uppercase;
+      margin-bottom:1rem;
+    }
+
+    .sec-label::before{
+      content:'';
+      display:block;
+      width:28px;
+      height:1.5px;
+      background:var(--accent);
+    }
+
+    .sec-title{
+      font-family:var(--font-head);
+      font-size:clamp(1.8rem,3.5vw,2.5rem);
+      font-weight:800;
+      letter-spacing:-1px;
+      line-height:1.15;
+      margin-bottom:1rem;
+    }
+
+    .sec-sub{
+      font-size:1rem;
+      color:var(--text2);
+      max-width:560px;
+      line-height:1.75;
+      margin-bottom:2.5rem;
+    }
+
+    .btn-primary{
+      padding:13px 30px;
+      border-radius:99px;
+      background:linear-gradient(135deg,var(--accent),var(--accent3));
+      color:#fff;
+      font-size:.95rem;
+      font-weight:600;
+      box-shadow:0 0 28px var(--glow);
+      transition:all .25s;
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+    }
+
+    .btn-primary:hover{
+      transform:translateY(-2px);
+    }
+
+    /* BLOG LAYOUT */
+    .blog-layout{
+      display:grid;
+      grid-template-columns:1fr 340px;
+      gap:3rem;
+      align-items:start;
+    }
+
+    /* FEATURED POST */
+    .featured-post{
+      background:var(--surface);
+      border:1px solid var(--border2);
+      border-radius:var(--r2);
+      overflow:hidden;
+      margin-bottom:2.5rem;
+      transition:all .3s;
+      cursor:pointer;
+    }
+
+    .featured-post:hover{
+      border-color:var(--accent);
+      box-shadow:0 24px 64px var(--glow);
+    }
+
+    .featured-img{
+      height:280px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:5rem;
+      position:relative;
+    }
+
+    .featured-badge{
+      position:absolute;
+      z-index:2;
+      top:20px;
+      left:20px;
+      padding:5px 14px;
+      border-radius:99px;
+      background:linear-gradient(135deg,var(--accent),var(--accent3));
+      color:#fff;
+      font-size:.75rem;
+      font-weight:700;
+    }
+
+    .featured-body{
+      padding:32px;
+    }
+
+    .post-meta{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      margin-bottom:14px;
+      flex-wrap:wrap;
+    }
+
+    .post-cat{
+      padding:4px 12px;
+      border-radius:99px;
+      font-size:.75rem;
+      font-weight:600;
+      background:var(--glow);
+      border:1px solid var(--border2);
+      color:var(--accent);
+    }
+
+    .post-date{
+      font-size:.78rem;
+      color:var(--text3);
+      font-family:var(--font-mono);
+    }
+
+    .post-read{
+      font-size:.78rem;
+      color:var(--text3);
+    }
+
+    .post-title{
+      font-family:var(--font-head);
+      font-size:1.4rem;
+      font-weight:800;
+      letter-spacing:-.5px;
+      line-height:1.25;
+      margin-bottom:12px;
+    }
+
+    .post-excerpt{
+      font-size:.9rem;
+      color:var(--text2);
+      line-height:1.75;
+      margin-bottom:18px;
+    }
+
+    .post-author{
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+
+    .author-av{
+      width:36px;
+      height:36px;
+      border-radius:50%;
+      background:linear-gradient(135deg,var(--accent),var(--accent3));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:.8rem;
+      font-weight:700;
+      color:#fff;
+      flex-shrink:0;
+    }
+
+    .author-name{
+      font-size:.85rem;
+      font-weight:600;
+    }
+
+    .author-role{
+      font-size:.75rem;
+      color:var(--text2);
+    }
+
+    /* POST GRID */
+    .posts-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:20px;
+    }
+
+    .post-card{
+      background:var(--surface);
+      border:1px solid var(--border);
+      border-radius:var(--r2);
+      overflow:hidden;
+      transition:all .3s;
+      cursor:pointer;
+    }
+
+    .post-card:hover{
+      border-color:var(--accent);
+      transform:translateY(-4px);
+      box-shadow:0 16px 48px var(--glow);
+    }
+
+    .post-img{
+      height:160px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:3rem;
+    }
+
+    .featured-img img,
+    .post-img img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    .post-body{
+      padding:20px;
+    }
+
+    .post-body .post-title{
+      font-size:1rem;
+      margin-bottom:8px;
+    }
+
+    .post-body .post-excerpt{
+      font-size:.83rem;
+      margin-bottom:14px;
+      display:-webkit-box;
+      -webkit-line-clamp:3;
+      -webkit-box-orient:vertical;
+      overflow:hidden;
+    }
+
+    .read-more{
+      font-size:.8rem;
+      color:var(--accent);
+      font-weight:600;
+      display:flex;
+      align-items:center;
+      gap:5px;
+      transition:gap .2s;
+    }
+
+    .post-card:hover .read-more{
+      gap:10px;
+    }
+
+    /* SIDEBAR */
+    .sidebar{
+      display:flex;
+      flex-direction:column;
+      gap:24px;
+    }
+
+    .sidebar-widget{
+      background:var(--surface);
+      border:1px solid var(--border);
+      border-radius:var(--r2);
+      padding:24px;
+    }
+
+    .widget-title{
+      font-family:var(--font-head);
+      font-size:.95rem;
+      font-weight:700;
+      margin-bottom:16px;
+      padding-bottom:12px;
+      border-bottom:1px solid var(--border);
+    }
+
+    .search-input{
+      width:100%;
+      padding:11px 16px;
+      background:var(--bg);
+      border:1.5px solid var(--border);
+      border-radius:var(--r);
+      color:var(--text);
+      font-family:var(--font-body);
+      font-size:.875rem;
+      outline:none;
+      transition:border-color .2s;
+    }
+
+    .search-input:focus{
+      border-color:var(--accent);
+    }
+
+    .search-input::placeholder{
+      color:var(--text3);
+    }
+
+    .category-list{
+      display:flex;
+      flex-direction:column;
+      gap:8px;
+    }
+
+    .cat-item{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:9px 14px;
+      border-radius:var(--r);
+      background:var(--surface2);
+      border:1px solid var(--border);
+      font-size:.85rem;
+      transition:all .2s;
+      cursor:pointer;
+    }
+
+    .cat-item:hover{
+      border-color:var(--accent);
+      color:var(--accent);
+    }
+
+    .cat-count{
+      font-family:var(--font-mono);
+      font-size:.75rem;
+      color:var(--text3);
+    }
+
+    .popular-list{
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+    }
+
+    .popular-item{
+      display:flex;
+      gap:12px;
+      cursor:pointer;
+      transition:opacity .2s;
+    }
+
+    .popular-item:hover{
+      opacity:.8;
+    }
+
+    .pop-num{
+      font-family:var(--font-head);
+      font-size:1.2rem;
+      font-weight:900;
+      color:var(--border2);
+      flex-shrink:0;
+      width:24px;
+    }
+
+    .pop-title{
+      font-size:.85rem;
+      font-weight:600;
+      line-height:1.4;
+      margin-bottom:3px;
+    }
+
+    .pop-meta{
+      font-size:.75rem;
+      color:var(--text3);
+      font-family:var(--font-mono);
+    }
+
+    .tag-cloud{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+
+    .tag-pill{
+      padding:5px 14px;
+      border-radius:99px;
+      font-size:.78rem;
+      background:var(--surface2);
+      border:1px solid var(--border);
+      color:var(--text2);
+      transition:all .2s;
+      cursor:pointer;
+    }
+
+    .tag-pill:hover{
+      border-color:var(--accent);
+      color:var(--accent);
+    }
+
+    .newsletter-form{
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+
+    .nl-input{
+      width:100%;
+      padding:11px 16px;
+      background:var(--bg);
+      border:1.5px solid var(--border);
+      border-radius:var(--r);
+      color:var(--text);
+      font-family:var(--font-body);
+      font-size:.875rem;
+      outline:none;
+      transition:border-color .2s;
+    }
+
+    .nl-input:focus{
+      border-color:var(--accent);
+    }
+
+    .nl-input::placeholder{
+      color:var(--text3);
+    }
+
+    .nl-btn{
+      padding:11px;
+      border-radius:var(--r);
+      background:linear-gradient(135deg,var(--accent),var(--accent3));
+      color:#fff;
+      font-size:.875rem;
+      font-weight:600;
+      transition:all .25s;
+      box-shadow:0 0 20px var(--glow);
+    }
+
+    .nl-btn:hover{
+      transform:translateY(-1px);
+    }
+
+    /* CTA */
+    .cta-band{
+      padding:80px 5vw;
+      text-align:center;
+    }
+
+    .cta-box{
+      max-width:1200px;
+      margin:0 auto;
+      padding:64px;
+      background:var(--surface);
+      border:1px solid var(--border2);
+      border-radius:var(--r2);
+      background-image:radial-gradient(ellipse 60% 70% at 50% 50%,rgba(124,106,247,.1) 0%,transparent 70%);
+    }
+
+    .cta-box h2{
+      font-family:var(--font-head);
+      font-size:clamp(1.6rem,3.5vw,2.4rem);
+      font-weight:800;
+      letter-spacing:-.5px;
+      margin-bottom:1rem;
+    }
+
+    .cta-box p{
+      color:var(--text2);
+      max-width:480px;
+      margin:0 auto 2rem;
+      line-height:1.75;
+    }
+
+    footer{
+      background:var(--bg2);
+      border-top:1px solid var(--border);
+      padding:60px 5vw 36px;
+    }
+
+    .foot-grid{
+      max-width:1200px;
+      margin:0 auto;
+      display:grid;
+      grid-template-columns:2fr 1fr 1fr 1fr;
+      gap:3rem;
+      margin-bottom:3rem;
+    }
+
+    .foot-brand-p{
+      font-size:.875rem;
+      color:var(--text2);
+      line-height:1.7;
+      max-width:260px;
+      margin-top:12px;
+    }
+
+    .foot-socials{
+      display:flex;
+      gap:10px;
+      margin-top:18px;
+    }
+
+    .soc-link{
+      width:36px;
+      height:36px;
+      border-radius:50%;
+      border:1px solid var(--border);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:var(--text2);
+      background:var(--surface2);
+      transition:all .25s;
+    }
+
+    .soc-link:hover{
+      border-color:var(--accent);
+      color:var(--accent);
+    }
+
+    .foot-col h4{
+      font-size:.875rem;
+      font-weight:700;
+      margin-bottom:14px;
+    }
+
+    .foot-col ul{
+      display:flex;
+      flex-direction:column;
+      gap:9px;
+    }
+
+    .foot-col ul li a{
+      font-size:.85rem;
+      color:var(--text2);
+      transition:color .2s;
+    }
+
+    .foot-col ul li a:hover{
+      color:var(--accent);
+    }
+
+    .foot-bottom{
+      max-width:1200px;
+      margin:0 auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding-top:1.5rem;
+      border-top:1px solid var(--border);
+      font-size:.8rem;
+      color:var(--text3);
+    }
+
+    .reveal{
+      opacity:0;
+      transform:translateY(28px);
+      transition:opacity .7s,transform .7s;
+    }
+
+    .reveal.visible{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    .reveal-left{
+      opacity:0;
+      transform:translateX(-28px);
+      transition:opacity .7s,transform .7s;
+    }
+
+    .reveal-left.visible{
+      opacity:1;
+      transform:translateX(0);
+    }
+
+    .reveal-right{
+      opacity:0;
+      transform:translateX(28px);
+      transition:opacity .7s,transform .7s;
+    }
+
+    .reveal-right.visible{
+      opacity:1;
+      transform:translateX(0);
+    }
+
+    @media(max-width:1024px){
+      .blog-layout{
+        grid-template-columns:1fr;
+      }
+
+      .sidebar{
+        display:grid;
+        grid-template-columns:1fr 1fr;
+      }
+
+      .foot-grid{
+        grid-template-columns:1fr 1fr;
+      }
+    }
+
+    @media(max-width:768px){
+      .sec{
+        padding:60px 5vw;
+      }
+
+      .nav-links{
+        display:none;
+      }
+
+      .hamburger{
+        display:flex;
+      }
+
+      .posts-grid{
+        grid-template-columns:1fr;
+      }
+
+      .sidebar{
+        grid-template-columns:1fr;
+      }
+
+      .cta-box{
+        padding:36px 20px;
+      }
+
+      .foot-grid{
+        grid-template-columns:1fr;
+        gap:2rem;
+      }
+
+      .foot-bottom{
+        flex-direction:column;
+        gap:8px;
+        text-align:center;
+      }
+    }
+
+    @media(max-width:480px){
+      .page-title{
+        font-size:2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div id="loader">
+  <div class="ll">ORJI PATIENCE WILLIAMS</div>
+  <div class="lb">
+    <div class="lf"></div>
+  </div>
+</div>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mob-close" id="mobClose">✕</button>
+  <a href="{% url 'home' %}" onclick="closeMob()">Home</a>
+  <a href="{% url 'about' %}" onclick="closeMob()">About</a>
+  <a href="{% url 'service' %}" onclick="closeMob()">Services</a>
+  <a href="{% url 'experience' %}" onclick="closeMob()">Experience</a>
+  <a href="{% url 'mywork' %}" onclick="closeMob()">My Work</a>
+  <a href="{% url 'blog' %}" onclick="closeMob()">Blog</a>
+  <a href="{% url 'contact' %}" onclick="closeMob()">Contact</a>
+</div>
+
+<nav id="navbar">
+  <a class="nav-logo" href="{% url 'home' %}">ORJI<span style="color:var(--accent2)">.</span>PATIENCE</a>
+
+  <div class="nav-links">
+    <a href="{% url 'home' %}">Home</a>
+    <a href="{% url 'about' %}">About</a>
+    <a href="{% url 'service' %}">Services</a>
+    <a href="{% url 'experience' %}">Experience</a>
+    <a href="{% url 'mywork' %}">My Work</a>
+    <a href="{% url 'blog' %}" class="active">Blog</a>
+    <a href="{% url 'contact' %}">Contact</a>
+  </div>
+
+  <div class="nav-right">
+    <button class="theme-btn" id="themeToggle">🌙</button>
+    <a href="{% url 'contact' %}" class="nav-cta">Hire Me</a>
+
+    <button class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="avail-bar">
+  <span class="avail-dot"></span>
+  <strong style="color:var(--text)">Technology &amp; Digital Skills</strong> — Practical articles, tutorials &amp; insights
+</div>
+
+<div class="page-hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="{% url 'home' %}">Home</a>
+      <span>/</span>
+      <span>Blog</span>
+    </div>
+
+    <h1 class="page-title">
+      Ideas on Tech,<br>
+      <span class="grad">Code &amp; Digital Growth</span>
+    </h1>
+
+    <p class="page-sub">
+      Explore practical articles on web development, programming, AI tools,
+      digital skills, and lessons from my learning and professional journey.
+    </p>
+  </div>
+</div>
+
+<section class="sec">
+  <div class="container">
+    <div class="blog-layout">
+
+      <div class="blog-main">
+
+        {% if posts %}
+
+          <!-- FEATURED BLOG POST -->
+          {% with featured=posts.0 %}
+
+          <div class="featured-post reveal">
+
+            <div class="featured-img"
+                 style="background:linear-gradient(135deg,#0f172a,#1e1b4b,#312e81)">
+
+              <span class="featured-badge">⭐ Latest Article</span>
+
+              {% if featured.image %}
+                <img src="{{ featured.image.url }}"
+                     alt="{{ featured.title }}">
+              {% else %}
+                <span aria-hidden="true">🎨</span>
+              {% endif %}
+
+            </div>
+
+            <div class="featured-body">
+
+              <div class="post-meta">
+                <span class="post-cat">Featured Article</span>
+
+                <span class="post-date">
+                  {{ featured.created_at|date:"M d, Y" }}
+                </span>
+              </div>
+
+              <h2 class="post-title">
+                {{ featured.title }}
+              </h2>
+
+              <p class="post-excerpt">
+                {% if featured.excerpt %}
+                  {{ featured.excerpt }}
+                {% else %}
+                  {{ featured.content|truncatewords:40 }}
+                {% endif %}
+              </p>
+
+              <div class="post-author">
+                <div class="author-av">OP</div>
+
+                <div>
+                  <div class="author-name">Orji Patience Williams</div>
+                  <div class="author-role">
+                    Developer &amp; Digital Solutions Specialist
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          {% endwith %}
+
+          <!-- LATEST ARTICLES -->
+          {% if posts|length > 1 %}
+
+            <div class="sec-label reveal">Latest Articles</div>
+
+            <div class="posts-grid">
+
+              {% for post in posts|slice:"1:" %}
+
+                <div class="post-card reveal">
+
+                  <div class="post-img"
+                       style="background:linear-gradient(135deg,#0c0a1e,#1c1040)">
+
+                    {% if post.image %}
+                      <img src="{{ post.image.url }}"
+                           alt="{{ post.title }}">
+                    {% else %}
+                      <span aria-hidden="true">📝</span>
+                    {% endif %}
+
+                  </div>
+
+                  <div class="post-body">
+
+                    <div class="post-meta">
+                      <span class="post-cat">Article</span>
+
+                      <span class="post-date">
+                        {{ post.created_at|date:"M d, Y" }}
+                      </span>
+                    </div>
+
+                    <h3 class="post-title">
+                      {{ post.title }}
+                    </h3>
+
+                    <p class="post-excerpt">
+                      {% if post.excerpt %}
+                        {{ post.excerpt }}
+                      {% else %}
+                        {{ post.content|truncatewords:25 }}
+                      {% endif %}
+                    </p>
+
+                    <div class="read-more">
+                      Published Article <span aria-hidden="true">→</span>
+                    </div>
+
+                  </div>
+                </div>
+
+              {% endfor %}
+
+            </div>
+
+          {% endif %}
+
+        {% else %}
+
+          <div class="sidebar-widget">
+            <h2 class="sec-title">No articles yet</h2>
+
+            <p class="sec-sub">
+              New articles will appear here soon. Please check back later!
+            </p>
+          </div>
+
+        {% endif %}
+
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+
+        <div class="sidebar-widget reveal-right">
+
+          <div class="widget-title">👋 About the Author</div>
+
+          <div class="post-author">
+            <div class="author-av">OP</div>
+
+            <div>
+              <div class="author-name">Orji Patience Williams</div>
+              <div class="author-role">
+                Developer &amp; Digital Solutions Specialist
+              </div>
+            </div>
+          </div>
+
+          <p style="font-size:.85rem;color:var(--text2);margin-top:14px;line-height:1.7;">
+            I share practical lessons, ideas, and experiences from web development,
+            programming, technology, and digital solutions.
+          </p>
+
+        </div>
+
+        <div class="sidebar-widget reveal-right">
+
+          <div class="widget-title">📚 Topics Covered</div>
+
+          <div class="tag-cloud">
+            <span class="tag-pill">Web Development</span>
+            <span class="tag-pill">HTML &amp; CSS</span>
+            <span class="tag-pill">JavaScript</span>
+            <span class="tag-pill">Python</span>
+            <span class="tag-pill">Django</span>
+            <span class="tag-pill">AI Tools</span>
+            <span class="tag-pill">UI/UX</span>
+            <span class="tag-pill">Digital Skills</span>
+            <span class="tag-pill">Career Growth</span>
+          </div>
+
+        </div>
+
+        <div class="sidebar-widget reveal-right">
+
+          <div class="widget-title">✍️ Stay Updated</div>
+
+          <p style="font-size:.85rem;color:var(--text2);line-height:1.7;">
+            Visit the blog regularly for new articles, practical tutorials,
+            technology insights, and lessons from real projects.
+          </p>
+
+        </div>
+
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="cta-box reveal">
+
+    <h2>Want to Work Together?</h2>
+
+    <p>
+      I write about what I build. If you like my thinking,
+      imagine what I can build for your business.
+    </p>
+
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+
+      <a href="{% url 'contact' %}" class="btn-primary">
+        Hire Me ✨
+      </a>
+
+      <a href="{% url 'mywork' %}"
+         style="padding:13px 30px;border-radius:99px;border:1.5px solid var(--border2);color:var(--text);font-size:.95rem;font-weight:600;background:var(--surface2);display:inline-flex;align-items:center;gap:8px;">
+        See My Work →
+      </a>
+
+    </div>
+  </div>
+</div>
+
+<footer>
+
+  <div class="foot-grid">
+
+    <div>
+
+      <a class="nav-logo" href="{% url 'home' %}">
+        ORJI<span style="color:var(--accent2)">.</span>PATIENCE
+      </a>
+
+      <p class="foot-brand-p">
+        Web development, digital solutions, technology, and practical learning.
+      </p>
+
+      <div class="foot-socials">
+
+        <a href="#" class="soc-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.4.6.1.82-.26.82-.58v-2.02c-3.34.72-4.04-1.61-4.04-1.61-.54-1.38-1.32-1.75-1.32-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.48 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.05.14 3 .4 2.28-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+        </a>
+
+        <a href="#" class="soc-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.86-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45z"/>
+          </svg>
+        </a>
+
+      </div>
+    </div>
+
+    <div class="foot-col">
+
+      <h4>Pages</h4>
+
+      <ul>
+        <li><a href="{% url 'home' %}">Home</a></li>
+        <li><a href="{% url 'about' %}">About</a></li>
+        <li><a href="{% url 'service' %}">Services</a></li>
+        <li><a href="{% url 'experience' %}">Experience</a></li>
+        <li><a href="{% url 'mywork' %}">My Work</a></li>
+        <li><a href="{% url 'blog' %}">Blog</a></li>
+        <li><a href="{% url 'contact' %}">Contact</a></li>
+      </ul>
+
+    </div>
+
+    <div class="foot-col">
+
+      <h4>Topics</h4>
+
+      <ul>
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">HTML &amp; CSS</a></li>
+        <li><a href="#">JavaScript</a></li>
+        <li><a href="#">Python &amp; Django</a></li>
+        <li><a href="#">AI Tools</a></li>
+        <li><a href="#">Digital Skills</a></li>
+      </ul>
+
+    </div>
+
+    <div class="foot-col">
+
+      <h4>Connect</h4>
+
+      <ul>
+        <li><a href="mailto:stavytech@gmail.com">stavytech@gmail.com</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">Twitter / X</a></li>
+        <li><a href="#">Upwork</a></li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <div class="foot-bottom">
+
+    <span>
+      © 2026
+      <span style="color:var(--accent)">Orji Patience Williams</span>.
+      All rights reserved.
+    </span>
+
+    <span>
+      Crafted with <span style="color:var(--accent)">♥</span>
+      and strong coffee ☕
+    </span>
+
+  </div>
+
+</footer>
+
+<script>
+  function hideL(){
+    var loader = document.getElementById('loader');
+
+    if(loader){
+      loader.classList.add('hide');
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded',function(){
+    setTimeout(hideL,1600);
+  });
+
+  setTimeout(hideL,2500);
+
+  var nav = document.getElementById('navbar');
+
+  window.addEventListener('scroll',function(){
+    if(nav){
+      nav.classList.toggle('scrolled',window.scrollY > 20);
+    }
+  });
+
+  var hamburger = document.getElementById('hamburger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  var mobClose = document.getElementById('mobClose');
+
+  if(hamburger && mobileMenu){
+    hamburger.addEventListener('click',function(){
+      mobileMenu.classList.add('open');
+    });
+  }
+
+  if(mobClose && mobileMenu){
+    mobClose.addEventListener('click',function(){
+      mobileMenu.classList.remove('open');
+    });
+  }
+
+  function closeMob(){
+    var menu = document.getElementById('mobileMenu');
+
+    if(menu){
+      menu.classList.remove('open');
+    }
+  }
+
+  var tb = document.getElementById('themeToggle');
+  var th = 'dark';
+
+  if(tb){
+    tb.addEventListener('click',function(){
+
+      th = th === 'dark' ? 'light' : 'dark';
+
+      document.documentElement.setAttribute('data-theme',th);
+
+      tb.textContent = th === 'dark' ? '🌙' : '☀️';
+
+    });
+  }
+
+  var els = document.querySelectorAll('.reveal,.reveal-left,.reveal-right');
+
+  var ro = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting){
+
+        var el = e.target;
+
+        var sib = Array.from(el.parentElement.children).filter(function(c){
+
+          return c.classList.contains('reveal') ||
+                 c.classList.contains('reveal-left') ||
+                 c.classList.contains('reveal-right');
+
+        });
+
+        setTimeout(function(){
+          el.classList.add('visible');
+        },sib.indexOf(el) * 70);
+
+        ro.unobserve(el);
+
+      }
+
+    });
+
+  },
+  
+  {threshold:0.1});
+
+  els.forEach(function(el){
+    ro.observe(el);
+  });
+</script>
+
+</body>
+</html>
