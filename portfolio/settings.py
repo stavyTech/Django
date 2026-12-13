@@ -6,7 +6,11 @@ SECRET_KEY = 'django-insecure-local-development-key-change-before-deployment'
 
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    ".vercel.app",
+    "localhost",
+    "127.0.0.1",
+]
 
 INSTALLED_APPS = [
     'django.contrib.admin',
