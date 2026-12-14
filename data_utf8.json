@@ -1,0 +1,196 @@
+[
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$lgJXyfddvFLC2xGnVNyE78$qoZmaqiRtD1wdt7+uPodGFyqv8Dmh5Xr8bzJfrVPDJs=",
+    "last_login": "2026-12-12T17:25:12.037Z",
+    "is_superuser": true,
+    "username": "patience_admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "patienceorji613@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-27T02:44:00.834Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "website.contactmessage",
+  "pk": 1,
+  "fields": {
+    "first_name": "stalon",
+    "last_name": "odo",
+    "email": "odostalon@gmail.com",
+    "phone": "08147599784",
+    "company": "stavyglobal",
+    "service": "Business Website",
+    "budget": "$500 – $1,000",
+    "timeline": "2–4 weeks",
+    "message": "dfvnlejap",
+    "referral_source": "Google Search",
+    "created_at": "2026-11-27T03:00:20.670Z"
+  }
+},
+{
+  "model": "website.contactmessage",
+  "pk": 2,
+  "fields": {
+    "first_name": "odo",
+    "last_name": "odo",
+    "email": "odostalon@gmail.com",
+    "phone": "08147599784",
+    "company": "stavyglobal",
+    "service": "E-commerce Frontend",
+    "budget": "$3,000 – $5,000",
+    "timeline": "2 – 4 weeks",
+    "message": "dfvnlejap",
+    "referral_source": "Google Search",
+    "created_at": "2026-12-12T20:15:35.018Z"
+  }
+},
+{
+  "model": "website.blogpost",
+  "pk": 1,
+  "fields": {
+    "title": "Five Tools Ever Developer Needs",
+    "image": "blog_images/1780013923118.png",
+    "content": "uheqguENBVHunqwiov whevenwuef wnjhr;nuigjf,LWQ/mw  jbvlerufgn3w.knvwje",
+    "excerpt": "rvftuyfyuyugihjkgtydcr fuvygfouijimgoi",
+    "status": "published",
+    "created_at": "2026-12-09T21:15:20.314Z",
+    "updated_at": "2026-12-09T21:15:20.314Z"
+  }
+},
+{
+  "model": "website.blogpost",
+  "pk": 2,
+  "fields": {
+    "title": "five Reasons you should learn web dev",
+    "image": "blog_images/1780947334910.png",
+    "content": "1. towe  build your own websites\r\n2. to know how to manage your websites yourself\r\n3. to make money\r\n4. content\r\n5. technically incline",
+    "excerpt": "web dev expert",
+    "status": "published",
+    "created_at": "2026-12-10T12:15:34.687Z",
+    "updated_at": "2026-12-10T12:15:34.687Z"
+  }
+},
+{
+  "model": "website.project",
+  "pk": 1,
+  "fields": {
+    "title": "Django Project",
+    "image": "project_images/port1.JPG",
+    "description": "portfollio project with python",
+    "technologies": "html",
+    "live_link": "",
+    "github_link": "",
+    "featured": false,
+    "created_at": "2026-12-10T12:35:25.014Z"
+  }
+},
+{
+  "model": "website.project",
+  "pk": 2,
+  "fields": {
+    "title": "Django Project",
+    "image": "project_images/port1_INr36TN.JPG",
+    "description": "portfollio project with python",
+    "technologies": "html, css javascripts, python & django",
+    "live_link": "",
+    "github_link": "",
+    "featured": true,
+    "created_at": "2026-12-10T12:35:49.024Z"
+  }
+},
+{
+  "model": "website.project",
+  "pk": 3,
+  "fields": {
+    "title": "dfrttrunr greft",
+    "image": "project_images/407958-removebg-preview0001.png",
+    "description": "vukyhbujkn;io ;iip'omkjn",
+    "technologies": "html, css, javascript",
+    "live_link": "",
+    "github_link": "",
+    "featured": false,
+    "created_at": "2026-12-11T00:40:10.484Z"
+  }
+},
+{
+  "model": "website.project",
+  "pk": 4,
+  "fields": {
+    "title": "dfrttrunr greft",
+    "image": "project_images/407958-removebg-preview0001_5v3RmXZ.png",
+    "description": "vukyhbujkn;io ;iip'omkjn",
+    "technologies": "html, css, javascript",
+    "live_link": "",
+    "github_link": "",
+    "featured": false,
+    "created_at": "2026-12-11T00:40:10.483Z"
+  }
+},
+{
+  "model": "website.project",
+  "pk": 5,
+  "fields": {
+    "title": "gyukkihoihyui",
+    "image": "project_images/hero.png",
+    "description": "wjgriwo;jd",
+    "technologies": "eljpogkt",
+    "live_link": "",
+    "github_link": "",
+    "featured": true,
+    "created_at": "2026-12-12T17:36:40.820Z"
+  }
+},
+{
+  "model": "website.experience",
+  "pk": 1,
+  "fields": {
+    "company": "BUYFORME LOGISTICS COMPANY",
+    "job_title": "CUSTOMER CARE REPRESENTATIVE",
+    "location": "CALABAR",
+    "start_date": "2021-08-31",
+    "end_date": "2022-04-20",
+    "currently_working": false,
+    "description": "Take calls and resolve customers queries"
+  }
+},
+{
+  "model": "website.service",
+  "pk": 1,
+  "fields": {
+    "title": "cac registeration",
+    "description": "register bussines with cooperate affairs",
+    "image": "",
+    "is_active": true,
+    "created_at": "2026-12-12T17:46:42.502Z"
+  }
+},
+{
+  "model": "website.service",
+  "pk": 2,
+  "fields": {
+    "title": "website development",
+    "description": "build website for business ownres",
+    "image": "",
+    "is_active": true,
+    "created_at": "2026-12-12T19:00:10.862Z"
+  }
+},
+{
+  "model": "website.service",
+  "pk": 3,
+  "fields": {
+    "title": "cac annual returns filling",
+    "description": "file anual reting for business owners",
+    "image": "service_images/1780013923118.png",
+    "is_active": true,
+    "created_at": "2026-12-12T19:07:05.687Z"
+  }
+}
+]
